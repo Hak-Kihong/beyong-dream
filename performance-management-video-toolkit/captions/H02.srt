@@ -1,0 +1,94 @@
+1
+00:00:00,300 --> 00:00:07,381
+Rating Analytics helps HR and leadership
+check that ratings are fair and
+
+2
+00:00:07,431 --> 00:00:08,471
+consistent.
+
+3
+00:00:08,521 --> 00:00:10,650
+Here's how to read it.
+
+4
+00:00:11,300 --> 00:00:19,874
+Go to Rating and select Rating Analytics.
+
+5
+00:00:19,924 --> 00:00:35,650
+This tab is visible only to an approved
+list of HR and management accounts.
+
+6
+00:00:36,300 --> 00:00:52,061
+Choose the year at the top, and use the
+Division filter to focus on one division,
+
+7
+00:00:52,111 --> 00:01:00,650
+or All divisions for the whole
+organisation.
+
+8
+00:01:01,300 --> 00:01:14,819
+The cards show how many employees have
+been rated, and how many fall into each
+
+9
+00:01:14,869 --> 00:01:18,994
+level, with percentages.
+
+10
+00:01:19,044 --> 00:01:30,650
+Improvement Required combines Needs
+Improvement and Unsatisfactory.
+
+11
+00:01:31,300 --> 00:01:39,728
+Rating Distribution compares the actual
+share at each level with the
+
+12
+00:01:39,778 --> 00:01:42,472
+organisational target.
+
+13
+00:01:42,522 --> 00:01:47,085
+The marker on each bar is the target.
+
+14
+00:01:47,135 --> 00:01:54,192
+The variance shows how far above or below
+target you are.
+
+15
+00:01:54,242 --> 00:01:58,556
+Amber means above, red means below.
+
+16
+00:01:58,606 --> 00:02:08,530
+The insight underneath highlights the
+biggest gap and prompts calibration before
+
+17
+00:02:08,580 --> 00:02:10,650
+the cycle closes.
+
+18
+00:02:11,300 --> 00:02:28,619
+The Employee Rating list shows each rated
+employee, their division and their rating.
+
+19
+00:02:28,669 --> 00:02:35,650
+Search by the beginning of a name.
+
+20
+00:02:36,300 --> 00:02:42,719
+Use these insights in calibration sessions
+before the cycle closes.
+
+21
+00:02:42,769 --> 00:02:44,650
+Thanks for watching.

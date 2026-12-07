@@ -1,0 +1,177 @@
+1
+00:00:00,300 --> 00:00:05,864
+The final step of the cycle is the overall
+performance rating.
+
+2
+00:00:05,914 --> 00:00:12,835
+In this video you'll rate your team using
+the five-point scale and track your
+
+3
+00:00:12,885 --> 00:00:13,650
+progress.
+
+4
+00:00:14,300 --> 00:00:21,047
+Go to Rating and select My Team Rating.
+
+5
+00:00:21,097 --> 00:00:29,761
+Make sure the year at the top is the
+current year.
+
+6
+00:00:29,811 --> 00:00:38,650
+New ratings can only be added for the
+current year.
+
+7
+00:00:39,300 --> 00:00:52,643
+The banner summarises your team: how many
+direct reports you have, how many you've
+
+8
+00:00:52,693 --> 00:00:58,850
+rated, and how many are still pending.
+
+9
+00:00:58,900 --> 00:01:08,650
+The progress bar shows how far through
+your ratings you are.
+
+10
+00:01:09,300 --> 00:01:26,648
+Use the chips to show only people who are
+Not Rated, Saved or Submitted, or search
+
+11
+00:01:26,698 --> 00:01:33,650
+by name, job title or department.
+
+12
+00:01:34,300 --> 00:01:47,459
+Each card shows the person's rating
+status, their current rating, and an
+
+13
+00:01:47,509 --> 00:01:50,027
+action button.
+
+14
+00:01:50,077 --> 00:01:58,650
+Not Rated means no rating has been entered
+yet.
+
+15
+00:01:59,300 --> 00:02:01,969
+Select Add rating.
+
+16
+00:02:02,019 --> 00:02:09,976
+The evaluation panel shows the employee
+and the year.
+
+17
+00:02:10,026 --> 00:02:21,155
+Read each level carefully: from
+Unsatisfactory, through Needs Improvement,
+
+18
+00:02:21,205 --> 00:02:28,709
+Effective and Highly Effective, up to
+Exceptional.
+
+19
+00:02:28,759 --> 00:02:40,643
+Choose the rating that best reflects the
+employee's performance, based on their
+
+20
+00:02:40,693 --> 00:02:48,650
+end-year review, and select Submit rating
+to save it.
+
+21
+00:02:49,300 --> 00:02:55,169
+Saved ratings remain editable.
+
+22
+00:02:55,219 --> 00:03:07,206
+Select Edit rating, choose a different
+level, and save again.
+
+23
+00:03:07,256 --> 00:03:18,650
+As the note says, you can keep editing
+until the deadline.
+
+24
+00:03:19,300 --> 00:03:32,442
+Once a rating has been finalised, its
+status changes to Submitted and it can no
+
+25
+00:03:32,492 --> 00:03:35,281
+longer be edited.
+
+26
+00:03:35,331 --> 00:03:45,634
+Only then does it appear on the employee's
+own My Rating page.
+
+27
+00:03:45,684 --> 00:03:53,650
+A saved rating is never visible to the
+employee.
+
+28
+00:03:54,300 --> 00:04:07,201
+You can also rate from Team Structure,
+which shows your position in the
+
+29
+00:04:07,251 --> 00:04:13,950
+organisation and your direct reports.
+
+30
+00:04:14,000 --> 00:04:28,907
+The Add rating button appears only on your
+own direct reports' cards, and it opens
+
+31
+00:04:28,957 --> 00:04:33,650
+the same evaluation panel.
+
+32
+00:04:34,300 --> 00:04:35,263
+Let's recap.
+
+33
+00:04:35,313 --> 00:04:41,762
+In My Team Rating, choose the current
+year, select Add rating, pick the level
+
+34
+00:04:41,812 --> 00:04:45,476
+that best reflects performance, and save
+it.
+
+35
+00:04:45,526 --> 00:04:52,650
+Saved ratings stay editable, and employees
+see their rating only once it's finalised.
+
+36
+00:04:53,300 --> 00:04:57,625
+Saved ratings stay editable until they are
+finalised.
+
+37
+00:04:57,675 --> 00:05:01,999
+Follow HR's instructions for the
+submission deadline.
+
+38
+00:05:02,049 --> 00:05:03,650
+Thanks for watching.

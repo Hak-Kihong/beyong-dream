@@ -1,0 +1,111 @@
+1
+00:00:00,300 --> 00:00:08,282
+As a line manager, Manager Approval is
+your control centre for the performance
+
+2
+00:00:08,332 --> 00:00:08,797
+year.
+
+3
+00:00:08,847 --> 00:00:10,650
+Let's take a tour.
+
+4
+00:00:11,300 --> 00:00:16,433
+Select Manager Approval in the left menu.
+
+5
+00:00:16,483 --> 00:00:21,870
+It only appears if you have direct
+reports.
+
+6
+00:00:21,920 --> 00:00:32,237
+When it opens, the app loads your direct
+reports from Microsoft 365, together with
+
+7
+00:00:32,287 --> 00:00:35,650
+their KPIs and assessments.
+
+8
+00:00:36,300 --> 00:00:44,529
+The year filter at the top controls which
+performance year you're reviewing.
+
+9
+00:00:44,579 --> 00:00:48,014
+Refresh reloads the latest data.
+
+10
+00:00:48,064 --> 00:00:55,204
+And as this note explains, development
+plan approvals aren't here.
+
+11
+00:00:55,254 --> 00:01:00,650
+They stay in the Individual Development
+Plan area.
+
+12
+00:01:01,300 --> 00:01:04,490
+On the left is your team.
+
+13
+00:01:04,540 --> 00:01:10,841
+Each person shows a status for the tab
+you're on.
+
+14
+00:01:10,891 --> 00:01:20,302
+On Team KPI Setting, you'll see how many
+KPIs are pending, or Up to date.
+
+15
+00:01:20,352 --> 00:01:29,115
+On the review tabs, you'll see Not
+submitted, To review, Reviewed or
+
+16
+00:01:29,165 --> 00:01:30,800
+Acknowledged.
+
+17
+00:01:30,850 --> 00:01:40,650
+People who are waiting for you are always
+listed first, so start at the top.
+
+18
+00:01:41,300 --> 00:01:54,263
+If you have a large team, type a name in
+the search box.
+
+19
+00:01:54,313 --> 00:02:05,650
+The count shows how many direct reports
+you have.
+
+20
+00:02:06,300 --> 00:02:15,495
+Select a team member to open their
+details.
+
+21
+00:02:15,545 --> 00:02:25,815
+The team list folds away to give you more
+space.
+
+22
+00:02:25,865 --> 00:02:40,650
+To pick someone else, select this menu
+button to bring the list back.
+
+23
+00:02:41,300 --> 00:02:47,410
+Next, watch M02 to review and approve your
+team's KPIs.
+
+24
+00:02:47,460 --> 00:02:49,650
+Thanks for watching.

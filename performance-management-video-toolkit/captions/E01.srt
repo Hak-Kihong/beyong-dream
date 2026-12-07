@@ -1,0 +1,120 @@
+1
+00:00:00,300 --> 00:00:04,801
+Welcome to Performance Management in Your
+HR Partner.
+
+2
+00:00:04,851 --> 00:00:11,498
+In the next two minutes you'll get a quick
+tour of where your performance year
+
+3
+00:00:11,548 --> 00:00:16,650
+happens, from setting your KPIs to seeing
+your final rating.
+
+4
+00:00:17,300 --> 00:00:20,313
+This is Your HR Partner.
+
+5
+00:00:20,363 --> 00:00:30,907
+At the top you'll see a greeting with your
+name, photo and job title, so you always
+
+6
+00:00:30,957 --> 00:00:36,650
+know you're signed in with the right
+account.
+
+7
+00:00:37,300 --> 00:00:39,709
+On the left is the menu.
+
+8
+00:00:39,759 --> 00:00:48,109
+KPI Setting is where you create your goals
+and complete your mid-year and end-year
+
+9
+00:00:48,159 --> 00:00:49,850
+self-assessments.
+
+10
+00:00:49,900 --> 00:00:55,791
+Rating is where you'll find your final
+performance rating.
+
+11
+00:00:55,841 --> 00:01:01,426
+If you manage people, you'll also see
+Manager Approval.
+
+12
+00:01:01,476 --> 00:01:06,650
+It only appears for people who have direct
+reports.
+
+13
+00:01:07,300 --> 00:01:10,795
+KPI Setting has three tabs.
+
+14
+00:01:10,845 --> 00:01:20,511
+My KPIs is where you add your goals and
+send them to your line manager for
+
+15
+00:01:20,561 --> 00:01:21,693
+approval.
+
+16
+00:01:21,743 --> 00:01:31,277
+Mid-Year Assessment and End-Year
+Assessment are where you reflect on each
+
+17
+00:01:31,327 --> 00:01:41,650
+approved KPI, and where you later read and
+acknowledge your manager's feedback.
+
+18
+00:01:42,300 --> 00:01:50,860
+In the top right corner, the Performance
+year filter controls which year you're
+
+19
+00:01:50,910 --> 00:01:52,059
+looking at.
+
+20
+00:01:52,109 --> 00:01:55,329
+It starts on the current year.
+
+21
+00:01:55,379 --> 00:02:01,650
+If something seems to be missing, check
+this filter first.
+
+22
+00:02:02,300 --> 00:02:12,633
+Finally, under Rating, the My Rating tab
+shows your finalised performance rating
+
+23
+00:02:12,683 --> 00:02:17,435
+for the year and your rating history.
+
+24
+00:02:17,485 --> 00:02:26,650
+Your rating appears here once your
+manager's rating has been finalised.
+
+25
+00:02:27,300 --> 00:02:35,461
+Next, watch Setting Your KPIs to create
+and submit your goals for the year.
+
+26
+00:02:35,511 --> 00:02:37,650
+Thanks for watching.

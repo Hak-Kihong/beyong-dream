@@ -1,0 +1,117 @@
+1
+00:00:00,300 --> 00:00:08,210
+After you submit your KPIs, you'll want to
+follow their approval and fix anything
+
+2
+00:00:08,260 --> 00:00:10,569
+your manager sends back.
+
+3
+00:00:10,619 --> 00:00:11,650
+Here's how.
+
+4
+00:00:12,300 --> 00:00:17,542
+The approval chips filter your list.
+
+5
+00:00:17,592 --> 00:00:29,890
+Pending means your manager hasn't decided
+yet, Approved means the KPI is agreed, and
+
+6
+00:00:29,940 --> 00:00:36,505
+Rejected means it was sent back for
+revision.
+
+7
+00:00:36,555 --> 00:00:41,650
+Select All to see everything again.
+
+8
+00:00:42,300 --> 00:01:01,650
+To find a KPI quickly, type the beginning
+of its title in the search box.
+
+9
+00:01:02,300 --> 00:01:18,269
+Select View to see everything about a KPI:
+its details, category, related to, weight,
+
+10
+00:01:18,319 --> 00:01:27,127
+due date, KPI status, approval status and
+year.
+
+11
+00:01:27,177 --> 00:01:31,650
+Close it with the cross.
+
+12
+00:01:32,300 --> 00:01:41,965
+When your manager rejects a KPI, you
+receive an email titled "Your KPI needs
+
+13
+00:01:42,015 --> 00:01:50,913
+revision" with their comment, and the KPI
+shows a red Rejected status.
+
+14
+00:01:50,963 --> 00:02:01,011
+Notice that Edit is available on Pending
+and Rejected KPIs, but not on Approved
+
+15
+00:02:01,061 --> 00:02:01,650
+ones.
+
+16
+00:02:02,300 --> 00:02:04,373
+Select Edit.
+
+17
+00:02:04,423 --> 00:02:15,163
+The form opens with the title Edit KPI and
+your saved values.
+
+18
+00:02:15,213 --> 00:02:23,477
+Update the KPI based on your manager's
+comment.
+
+19
+00:02:23,527 --> 00:02:29,138
+Here we're making it measurable.
+
+20
+00:02:29,188 --> 00:02:34,444
+Then select Save and resubmit.
+
+21
+00:02:34,494 --> 00:02:46,650
+The KPI goes back to Pending, ready for
+your manager to review again.
+
+22
+00:02:47,300 --> 00:03:03,215
+A resubmitted KPI doesn't trigger an
+email, so let your manager know it's ready
+
+23
+00:03:03,265 --> 00:03:06,650
+for another look.
+
+24
+00:03:07,300 --> 00:03:14,767
+Once all your KPIs are approved, they
+appear in your Mid-Year Assessment.
+
+25
+00:03:14,817 --> 00:03:15,591
+See E04.
+
+26
+00:03:15,641 --> 00:03:17,650
+Thanks for watching.

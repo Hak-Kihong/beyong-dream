@@ -1,0 +1,435 @@
+# HR administrator and Troubleshooting video series: single source of truth.
+
+- id: H01
+  title: "The Performance Cycle End to End: An HR Guide"
+  series: hr
+  module: KPI Setting, Rating, Manager Approval
+  template: full
+  audience: HR administrators and HR business partners
+  objectives:
+    - Explain the full approval and acknowledgement workflow to employees and managers
+    - Know every status, notification and lock point
+    - Know which steps happen outside the app
+  prerequisites:
+    - Familiar with E01 and M01
+  starting_screen: Animated workflow diagram, then KPI Setting → My KPIs (demo employee)
+  steps:
+    - KPI submission and approval (statuses, 100% weight rule, emails)
+    - Mid-year and end-year - self-assessment, manager review, acknowledgement
+    - Performance rating - Saved, Submitted, My Rating
+    - Analytics and calibration
+    - Steps outside the app
+  outcome: HR can answer process questions and support users at every stage.
+  mistakes:
+    - Telling users that saved ratings are visible to employees. Only finalised ratings are.
+    - Telling users the end-year acknowledgement comment is recorded (QA flag F-03).
+    - Promising an organisation-wide completion dashboard. The app has none (QA flag F-14).
+  closing: Use the Feature Guides in this toolkit as your reference, and the QA flags list when users report unexpected behaviour.
+  recap_vo: >-
+    Let's recap. KPIs need manager approval and a total weight of one hundred percent. Each assessment moves from self-assessment, to manager review, to acknowledgement. Managers save ratings, which become visible once finalised, and Rating Analytics supports calibration.
+  intro_vo: >-
+    This guide is for HR. In eight minutes you'll see the whole performance cycle, every status, every
+    notification and every lock point, so you can support employees and managers with confidence.
+  scenes:
+    - dur: 45
+      screen: Motion graphic - cycle diagram
+      action: Animate the 13-stage cycle from the Overview.
+      nav: None (graphic)
+      mouse: None
+      highlight: Each stage lights up in sequence
+      vo: >-
+        The performance year has four phases. KPI setting, where employees set weighted goals and managers approve
+        them. The mid-year assessment. The end-year assessment. And finally the performance rating. Each
+        assessment has three steps: the employee's self-assessment, the manager's review, and the employee's
+        acknowledgement.
+      text: KPIs → Mid-Year → End-Year → Rating
+      transition: Wipe to screen recording
+    - dur: 50
+      screen: KPI Setting → My KPIs (demo employee)
+      action: Show the KPI list and weight panel.
+      nav: KPI Setting → My KPIs
+      mouse: Hover over the weight panel, approval pills and Edit buttons.
+      highlight: Weight rule message; Pending, Approved and Rejected pills
+      vo: >-
+        In KPI Setting, employees add KPIs to a draft list and submit them together. Submission is blocked if the
+        total weight would exceed one hundred percent, and allowed with a warning if it's below. Submitted KPIs
+        are Pending, and the line manager receives an email. Employees can edit Pending and Rejected KPIs, and
+        each edit sends the KPI back as Pending. Approved KPIs are locked. Note that drafts are not stored until
+        they're submitted.
+      text: Pending → Approved / Rejected → resubmit
+      transition: Cut
+    - dur: 45
+      screen: Manager Approval → Team KPI Setting (demo manager)
+      action: Show approve and reject controls.
+      nav: Manager Approval → Team KPI Setting
+      mouse: Hover over the stats line, ✓ Approve, Reject, the comment box, and the bulk buttons.
+      highlight: Bulk buttons; comment box
+      vo: >-
+        Managers approve or reject in Manager Approval. Rejection always requires a comment and emails the
+        employee. Approve all pending only works when the total weight is exactly one hundred percent, while single
+        approvals don't check the weight and don't send an email. Once approved, a KPI can't be changed in the
+        app.
+      text: Reject needs a comment · Approve all needs 100%
+      transition: Cut
+    - dur: 50
+      screen: KPI Setting → Mid-Year Assessment (demo employee)
+      action: Show the steps and locks.
+      nav: KPI Setting → Mid-Year Assessment
+      mouse: Hover over the step cards, the overall comment hint and the Submit assessment button.
+      highlight: Step cards; lock hint
+      vo: >-
+        For each assessment, employees comment on every approved KPI. The overall comment unlocks only after
+        that. Submitting locks the employee's comments and emails the manager. The assessment rows themselves are
+        not created by the app. They must already exist for each approved KPI, so HR should confirm they are in
+        place before each assessment window opens.
+      text: Assessment rows must exist before the window opens
+      transition: Cut
+      rec:
+        callout: Confirm with IT how assessment rows are created (QA flag F-19)
+    - dur: 45
+      screen: Manager Approval → Mid-Year Review (demo manager)
+      action: Show the review statuses.
+      nav: Manager Approval → Mid-Year Review
+      mouse: Hover over Not submitted, To review, Reviewed and Acknowledged on team cards.
+      highlight: Status pills
+      vo: >-
+        Managers comment on every KPI and submit an overall review, which emails the employee. The manager can
+        update the review until the employee acknowledges. After that it's locked. At mid-year, the employee must
+        add a comment when acknowledging. At end-year, the current version doesn't store an acknowledgement
+        comment.
+      text: Not submitted → To review → Reviewed → Acknowledged
+      transition: Cut
+    - dur: 50
+      screen: Rating → My Team Rating (demo manager)
+      action: Show the Saved and Submitted statuses.
+      nav: Rating → My Team Rating
+      mouse: Hover over the status chips, a Saved card, and the rate panel footer note.
+      highlight: Saved vs Submitted
+      vo: >-
+        Ratings use a five-point scale with an organisational target distribution: five percent Exceptional,
+        fifteen Highly Effective, sixty-five Effective, ten Needs Improvement, and five Unsatisfactory. Managers
+        save ratings, which stay editable. A rating becomes Submitted, and visible on the employee's My Rating
+        page, only once it has been finalised in the final ratings list. In this version, that final step happens
+        outside the app.
+      text: Saved (editable) → Submitted (final, visible)
+      transition: Cut
+      rec:
+        callout: Bulk submit is unavailable in this build (QA flag F-01)
+    - dur: 40
+      screen: Rating → 📊 Rating Analytics
+      action: Preview analytics.
+      nav: Rating → Rating Analytics
+      mouse: Hover over the summary cards and the distribution chart.
+      highlight: Actual vs Target
+      vo: >-
+        Finalised ratings feed Rating Analytics, available to an approved list of HR and management accounts.
+        It compares the actual distribution with the target, by division, to support calibration. You'll find a
+        full walkthrough in the next video.
+      text: Rating Analytics → calibration
+      transition: Cut
+    - dur: 35
+      screen: Motion graphic - "Outside the app" checklist
+      action: Show the list of external dependencies.
+      nav: None (graphic)
+      mouse: None
+      highlight: Checklist items appear one by one
+      vo: >-
+        Finally, remember what sits outside the app. Direct reports come from Microsoft 365, so incorrect manager
+        records mean missing teams. Assessment rows and final ratings are prepared outside the app. And there's no
+        organisation-wide completion dashboard, so progress is monitored team by team.
+      text: Microsoft 365 managers · assessment rows · final ratings
+      transition: Fade to closing
+
+- id: H02
+  title: Using Rating Analytics for Calibration
+  series: hr
+  module: Rating → Rating Analytics
+  template: quick
+  audience: Allow-listed HR and management accounts
+  objectives:
+    - Open Rating Analytics and filter by year and division
+    - Read actual vs target distribution and the variance indicators
+    - Find individual ratings in the Employee Rating list
+  prerequisites:
+    - Your account is on the Rating Analytics allow-list
+    - "Demo only: final ratings exist for at least two divisions"
+  starting_screen: Rating → 📊 Rating Analytics
+  steps:
+    - Open the Rating Analytics tab
+    - Select the FY and a division
+    - Read the summary cards
+    - Compare actual vs target in Rating Distribution and read the insight
+    - Search the Employee Rating list
+  outcome: HR can identify where the distribution deviates from target and prepare calibration discussions.
+  mistakes:
+    - Expecting saved (unfinalised) ratings to be included. Only final ratings are counted.
+    - Not seeing the tab. Access is limited to an allow-list maintained in the app.
+    - Reading Improvement Required as a single level. It combines Needs Improvement and Unsatisfactory.
+  closing: Use these insights in calibration sessions before the cycle closes.
+  intro_vo: >-
+    Rating Analytics helps HR and leadership check that ratings are fair and consistent. Here's how to read it.
+  scenes:
+    - dur: 25
+      screen: Rating → 📊 Rating Analytics
+      action: Open the tab.
+      nav: Rating → Rating Analytics
+      mouse: Click the 📊 Rating Analytics tab. Hover over the header.
+      highlight: Tab and header HR & MANAGEMENT INSIGHTS
+      vo: >-
+        Go to Rating and select Rating Analytics. This tab is visible only to an approved list of HR and
+        management accounts.
+      text: Restricted to approved accounts
+      transition: Cut
+    - dur: 25
+      screen: Filters
+      action: Select the year and a division.
+      nav: FY dropdown; DIVISION filter
+      mouse: Choose the current FY. Open DIVISION and select a demo division. Then return to All divisions.
+      highlight: FY dropdown and DIVISION filter
+      vo: >-
+        Choose the year at the top, and use the Division filter to focus on one division, or All divisions for
+        the whole organisation.
+      text: FY · Division
+      transition: Cut
+    - dur: 30
+      screen: Summary cards
+      action: Read the cards.
+      nav: Card row
+      mouse: Hover over each card.
+      highlight: Total Employees Rated; level cards; Improvement Required
+      vo: >-
+        The cards show how many employees have been rated, and how many fall into each level, with percentages.
+        Improvement Required combines Needs Improvement and Unsatisfactory.
+      text: Counts and % by level
+      transition: Cut
+    - dur: 40
+      screen: Rating Distribution
+      action: Compare actual vs target.
+      nav: Rating Distribution card
+      mouse: Hover over each bar, the target marker and the variance pill. Then the insight.
+      highlight: Bars, target markers, variance pills (amber above / red below / green on target), insight text
+      vo: >-
+        Rating Distribution compares the actual share at each level with the organisational target. The marker
+        on each bar is the target. The variance shows how far above or below target you are. Amber means above,
+        red means below. The insight underneath highlights the biggest gap and prompts calibration before the
+        cycle closes.
+      text: Actual vs Target → calibrate
+      transition: Cut
+      rec:
+        zoom: 130% on the distribution card
+    - dur: 25
+      screen: Employee Rating list
+      action: Search an employee.
+      nav: Employee Rating card
+      mouse: Type the start of a demo name in search and press Tab.
+      highlight: Search box and result row
+      vo: >-
+        The Employee Rating list shows each rated employee, their division and their rating. Search by the
+        beginning of a name.
+      text: Find an individual rating
+      transition: Fade to closing
+      rec:
+        enter: Alex
+        callout: Use demo data only - never show real employees' ratings
+
+- id: H03
+  title: Team Structure, HR Rating Access and Monitoring Limits
+  series: hr
+  module: Rating → Team Structure; Manager Approval
+  template: quick
+  audience: HR administrators (HR shared mailbox users)
+  objectives:
+    - Navigate the organisation in Team Structure
+    - Understand who can add ratings from Team Structure
+    - Know how progress can and cannot be monitored in the app
+  prerequisites:
+    - Signed in with the HR shared mailbox account in the training environment
+  starting_screen: Rating → 🏢 Team Structure
+  steps:
+    - Open Team Structure and select My organization
+    - Drill down with "n reports ›" and move up with REPORTS TO
+    - Identify the + Add rating permission
+    - Review the monitoring options - manager team lists, My Team Rating and Analytics
+  outcome: HR understands their special access and the limits of in-app monitoring.
+  mistakes:
+    - Adding a rating on a manager's behalf without agreement. The HR shared mailbox can add ratings for any employee shown.
+    - Expecting Manager Approval to list the whole organisation for HR. It lists only the account's own direct reports.
+  closing: For organisation-wide progress, agree a reporting approach with IT. The app has no built-in completion report.
+  intro_vo: >-
+    HR has some extra access in the Rating area, and it's important to know its limits. Let's look.
+  scenes:
+    - dur: 30
+      screen: Rating → 🏢 Team Structure
+      action: Open Team Structure.
+      nav: Rating → Team Structure
+      mouse: Click the tab. Click ⌂ My organization.
+      highlight: SELECTED MANAGER card; direct reports grid
+      vo: >-
+        Team Structure shows a person, their manager above, and their direct reports below. My organization
+        brings you back to your own position.
+      text: Team Structure
+      transition: Cut
+    - dur: 35
+      screen: Team Structure
+      action: Drill down and move up.
+      nav: Direct report card → "n reports ›"; REPORTS TO card
+      mouse: Click "n reports ›" on a manager card. Then click the REPORTS TO card to go back up.
+      highlight: The "n reports ›" button; REPORTS TO (tap to move up)
+      vo: >-
+        Select the reports button on a card to drill down into that team. Select the Reports to card to move up.
+        Most users can only move up within their own reporting line. HR accounts can move up freely.
+      text: Drill down · move up
+      transition: Cut
+      rec:
+        callout: Other users see "You are not allowed to navigate upward in the org chart."
+    - dur: 35
+      screen: Team Structure → direct report card
+      action: Show + Add rating on any card (HR mailbox).
+      nav: Any direct report card
+      mouse: Hover over + Add rating. Do not click.
+      highlight: + Add rating
+      vo: >-
+        When you're signed in with the HR shared mailbox, the Add rating button appears on every employee card,
+        not just your own direct reports. It's enabled for the current year when no rating exists yet. Use it only
+        when agreed, for example when a manager has left.
+      text: HR mailbox → + Add rating on any card
+      transition: Cut
+      rec:
+        callout: Do not save a rating in this scene
+    - dur: 40
+      screen: Manager Approval (HR mailbox) and the monitoring summary graphic
+      action: Show the HR mailbox's Manager Approval view, then the summary graphic.
+      nav: Manager Approval
+      mouse: Click Manager Approval. Hover over the team count.
+      highlight: Team count; the "Where to monitor" graphic
+      vo: >-
+        The HR mailbox can open Manager Approval, but it lists only that account's own direct reports. Team
+        progress is visible to each manager in their own Manager Approval and My Team Rating pages. Organisation-wide,
+        Rating Analytics covers finalised ratings. There's no built-in report for KPI or assessment completion, so
+        agree a reporting approach with IT.
+      text: Monitoring - manager views · Analytics · (no org-wide completion report)
+      transition: Fade to closing
+
+- id: T01
+  title: Performance Management Troubleshooting and FAQ
+  series: all
+  module: KPI Setting, Rating, Manager Approval
+  template: troubleshooting
+  audience: Employees, line managers and HR
+  objectives:
+    - Resolve the most common messages and "missing" situations without raising a ticket
+    - Know when to contact HR or IT
+  prerequisites:
+    - None
+  starting_screen: Title card "Troubleshooting & FAQ", then the relevant screens
+  steps:
+    - My KPIs or assessments are missing
+    - I can't submit my KPIs
+    - I can't edit my KPI or comment
+    - My manager can't approve all my KPIs
+    - I can't see Manager Approval, or my team is missing
+    - I can't add a rating
+    - My rating doesn't appear
+  outcome: Users can self-diagnose the eight most common issues.
+  mistakes:
+    - Raising a ticket before checking the Performance year filter.
+  closing: Still stuck? Contact HR with a screenshot of the message you see.
+  intro_vo: >-
+    Something not working as expected? Here are the most common questions about Performance Management, and how to
+    fix them in seconds.
+  scenes:
+    - dur: 30
+      screen: KPI Setting → year filter
+      action: "Q1 - My KPIs or assessments are missing."
+      nav: KPI Setting → Performance year
+      mouse: Change the Performance year from last year to the current year.
+      highlight: Performance year dropdown
+      vo: >-
+        Question one. My KPIs or assessment seem to be missing. First, check the year filter at the top right.
+        Every tab shows one year at a time. If the Mid-Year or End-Year tab says there are no approved KPIs, your
+        KPIs may still be pending approval, or the assessment may not be open yet. Check with your manager or HR.
+      text: "Q1 · Check the year filter"
+      transition: Chapter card
+    - dur: 30
+      screen: KPI form → Submit to manager
+      action: "Q2 - I can't submit my KPIs."
+      nav: KPI form
+      mouse: Show the disabled Submit button with no drafts; show the over-100% error.
+      highlight: "Disabled Submit to manager; error Total weight would be X%"
+      vo: >-
+        Question two. I can't submit my KPIs. Submit to manager is greyed out until you add at least one KPI to
+        your draft list. If you see "Total weight would be more than one hundred percent", reduce a weight or
+        remove a draft. And if you see "Please fill in all required KPI information", complete every field marked
+        with a star.
+      text: "Q2 · Drafts · 100% · required fields"
+      transition: Chapter card
+    - dur: 25
+      screen: KPI Setting → My KPIs
+      action: "Q3 - My drafts disappeared."
+      nav: KPI form
+      mouse: Point at the draft list.
+      highlight: Draft list
+      vo: >-
+        Question three. My drafts disappeared. Drafts are only kept while the app is open. If you closed or
+        refreshed it before submitting, add them again, and submit in the same session.
+      text: "Q3 · Submit drafts before closing"
+      transition: Chapter card
+    - dur: 30
+      screen: KPI list and assessment list
+      action: "Q4 - I can't edit my KPI or comment."
+      nav: My KPIs; Mid-Year Assessment
+      mouse: Hover over an Approved row (no Edit), then a submitted assessment (no Add/Edit).
+      highlight: Missing Edit buttons
+      vo: >-
+        Question four. I can't edit my KPI or my comment. Approved KPIs can't be edited. Ask your manager or HR if
+        something has to change. Self-assessment comments lock once you select Submit assessment.
+      text: "Q4 · Approved and submitted items are locked"
+      transition: Chapter card
+    - dur: 30
+      screen: Manager Approval → Team KPI Setting
+      action: "Q5 - Approve all pending doesn't work."
+      nav: Manager Approval
+      mouse: Show the weight warning and the message after clicking Approve all pending.
+      highlight: Weight warning
+      vo: >-
+        Question five, for managers. Approve all pending doesn't work. It requires the employee's total weight to
+        be exactly one hundred percent. Approve KPIs one by one, or ask the employee to adjust their weights. And
+        remember, to reject, type your reason in the comment box first.
+      text: "Q5 · Approve all = exactly 100%"
+      transition: Chapter card
+    - dur: 25
+      screen: Left menu / Manager Approval team list
+      action: "Q6 - I can't see Manager Approval, or someone is missing from my team."
+      nav: Left menu
+      mouse: Point to the menu, then to "You have no direct reports in Microsoft 365."
+      highlight: Menu; empty team message
+      vo: >-
+        Question six. I can't see Manager Approval, or someone is missing from my team. Your team comes from your
+        Microsoft 365 profile. If your direct reports aren't recorded there, contact HR to update your reporting
+        line.
+      text: "Q6 · Team = Microsoft 365 reporting line"
+      transition: Chapter card
+    - dur: 30
+      screen: Rating → My Team Rating
+      action: "Q7 - I can't add a rating."
+      nav: Rating → My Team Rating
+      mouse: Change FY to last year to show "Not rated" disabled; back to current year.
+      highlight: Disabled Not rated; ✓ Submitted
+      vo: >-
+        Question seven. I can't add a rating. New ratings can only be added for the current year, so check the
+        year at the top. If the button says Submitted, the rating is final and locked. If it says Edit rating, a
+        rating is already saved, so just edit it.
+      text: "Q7 · Current year only · Submitted = locked"
+      transition: Chapter card
+    - dur: 25
+      screen: Rating → My Rating
+      action: "Q8 - My rating doesn't appear."
+      nav: Rating → My Rating
+      mouse: Hover over "Your rating will appear here once your manager submits it."
+      highlight: Message text
+      vo: >-
+        And question eight. My rating doesn't appear. Your rating shows on My Rating only once it has been
+        finalised, not while your manager is still working on it. Check the year, and ask your manager or HR about
+        the timeline.
+      text: "Q8 · Ratings appear once finalised"
+      transition: Fade to closing

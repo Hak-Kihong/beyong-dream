@@ -1,0 +1,109 @@
+1
+00:00:00,300 --> 00:00:08,637
+HR has some extra access in the Rating
+area, and it's important to know its
+
+2
+00:00:08,687 --> 00:00:09,420
+limits.
+
+3
+00:00:09,470 --> 00:00:10,650
+Let's look.
+
+4
+00:00:11,300 --> 00:00:27,801
+Team Structure shows a person, their
+manager above, and their direct reports
+
+5
+00:00:27,851 --> 00:00:29,108
+below.
+
+6
+00:00:29,158 --> 00:00:40,650
+My organization brings you back to your
+own position.
+
+7
+00:00:41,300 --> 00:00:52,776
+Select the reports button on a card to
+drill down into that team.
+
+8
+00:00:52,826 --> 00:00:59,514
+Select the Reports to card to move up.
+
+9
+00:00:59,564 --> 00:01:10,153
+Most users can only move up within their
+own reporting line.
+
+10
+00:01:10,203 --> 00:01:15,650
+HR accounts can move up freely.
+
+11
+00:01:16,300 --> 00:01:27,226
+When you're signed in with the HR shared
+mailbox, the Add rating button appears on
+
+12
+00:01:27,276 --> 00:01:34,454
+every employee card, not just your own
+direct reports.
+
+13
+00:01:34,504 --> 00:01:42,485
+It's enabled for the current year when no
+rating exists yet.
+
+14
+00:01:42,535 --> 00:01:50,650
+Use it only when agreed, for example when
+a manager has left.
+
+15
+00:01:51,300 --> 00:02:00,106
+The HR mailbox can open Manager Approval,
+but it lists only that account's own
+
+16
+00:02:00,156 --> 00:02:01,810
+direct reports.
+
+17
+00:02:01,860 --> 00:02:11,120
+Team progress is visible to each manager
+in their own Manager Approval and My Team
+
+18
+00:02:11,170 --> 00:02:12,596
+Rating pages.
+
+19
+00:02:12,646 --> 00:02:19,523
+Organisation-wide, Rating Analytics covers
+finalised ratings.
+
+20
+00:02:19,573 --> 00:02:27,584
+There's no built-in report for KPI or
+assessment completion, so agree a
+
+21
+00:02:27,634 --> 00:02:30,650
+reporting approach with IT.
+
+22
+00:02:31,300 --> 00:02:36,652
+For organisation-wide progress, agree a
+reporting approach with IT.
+
+23
+00:02:36,702 --> 00:02:40,038
+The app has no built-in completion report.
+
+24
+00:02:40,088 --> 00:02:41,650
+Thanks for watching.

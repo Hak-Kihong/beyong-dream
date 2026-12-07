@@ -1,0 +1,101 @@
+1
+00:00:00,300 --> 00:00:07,123
+Once your manager has reviewed your
+assessment, it's your turn to read their
+
+2
+00:00:07,173 --> 00:00:09,655
+feedback and acknowledge it.
+
+3
+00:00:09,705 --> 00:00:10,650
+Here's how.
+
+4
+00:00:11,300 --> 00:00:22,671
+When your manager completes their review,
+you'll receive an email.
+
+5
+00:00:22,721 --> 00:00:35,650
+Open Your HR Partner and go to the Mid-
+Year Assessment tab in KPI Setting.
+
+6
+00:00:36,300 --> 00:00:47,256
+Your manager's comment now appears under
+each KPI.
+
+7
+00:00:47,306 --> 00:01:04,865
+Select View to see everything for a KPI in
+one place: your self-assessment, your
+
+8
+00:01:04,915 --> 00:01:15,650
+manager's comment and the acknowledgement
+status.
+
+9
+00:01:16,300 --> 00:01:26,839
+Your manager's overall feedback is shown
+here.
+
+10
+00:01:26,889 --> 00:01:40,650
+Take time to read it, and talk it through
+with your manager.
+
+11
+00:01:41,300 --> 00:01:47,476
+When you're ready, select Acknowledge.
+
+12
+00:01:47,526 --> 00:01:49,770
+Read the note.
+
+13
+00:01:49,820 --> 00:02:01,730
+Acknowledging confirms you've read and
+discussed your manager's feedback.
+
+14
+00:02:01,780 --> 00:02:10,741
+It doesn't necessarily mean you agree with
+every point.
+
+15
+00:02:10,791 --> 00:02:23,029
+At mid-year, a comment is required, so add
+your thoughts and select Confirm
+
+16
+00:02:23,079 --> 00:02:25,650
+acknowledgement.
+
+17
+00:02:26,300 --> 00:02:36,305
+At the end of the year, the same
+Acknowledge button appears on the End-Year
+
+18
+00:02:36,355 --> 00:02:45,555
+Assessment tab once your manager has
+completed their end-year review.
+
+19
+00:02:45,605 --> 00:02:50,650
+Select it and confirm in the same way.
+
+20
+00:02:51,300 --> 00:02:54,245
+That completes the assessment cycle.
+
+21
+00:02:54,295 --> 00:02:59,986
+Your overall rating will appear later
+under Rating → My Rating (E07).
+
+22
+00:03:00,036 --> 00:03:01,650
+Thanks for watching.

@@ -1,0 +1,218 @@
+1
+00:00:00,300 --> 00:00:04,020
+Halfway through the year, it's time to
+reflect.
+
+2
+00:00:04,070 --> 00:00:10,436
+In this video you'll complete your mid-
+year self-assessment, commenting on each
+
+3
+00:00:10,486 --> 00:00:15,650
+approved KPI and sending an overall
+summary to your line manager.
+
+4
+00:00:16,300 --> 00:00:24,441
+Go to KPI Setting and select the Mid-Year
+Assessment tab.
+
+5
+00:00:24,491 --> 00:00:35,650
+Check that the Performance year at the top
+right is the year you're assessing.
+
+6
+00:00:36,300 --> 00:00:45,479
+The hero card shows how much of your self-
+assessment is complete.
+
+7
+00:00:45,529 --> 00:00:53,310
+Below it, three steps show where you are
+in the process.
+
+8
+00:00:53,360 --> 00:00:57,226
+First, your self-assessment.
+
+9
+00:00:57,276 --> 00:01:01,421
+Second, your manager's review.
+
+10
+00:01:01,471 --> 00:01:05,336
+Third, your acknowledgement.
+
+11
+00:01:05,386 --> 00:01:10,650
+Each step shows a tick when it's done.
+
+12
+00:01:11,300 --> 00:01:17,806
+Each approved KPI has its own row, with
+its weight and a status.
+
+13
+00:01:17,856 --> 00:01:21,494
+Not yet means you haven't commented.
+
+14
+00:01:21,544 --> 00:01:29,894
+My comment shows what you've written, and
+Manager comment will show your manager's
+
+15
+00:01:29,944 --> 00:01:31,430
+feedback later.
+
+16
+00:01:31,480 --> 00:01:40,035
+If a KPI is still pending approval, you'll
+see a note asking you to have it approved
+
+17
+00:01:40,085 --> 00:01:40,650
+first.
+
+18
+00:01:41,300 --> 00:01:43,252
+Select Add.
+
+19
+00:01:43,302 --> 00:01:57,809
+Write your self-assessment for this KPI:
+what went well, what you've achieved so
+
+20
+00:01:57,859 --> 00:02:03,632
+far, and where you need support.
+
+21
+00:02:03,682 --> 00:02:08,363
+Be specific and use facts.
+
+22
+00:02:08,413 --> 00:02:12,912
+Then select Save comment.
+
+23
+00:02:12,962 --> 00:02:25,650
+Your comment is saved straight away, and
+the row changes to Completed.
+
+24
+00:02:26,300 --> 00:02:32,165
+Do the same for each approved KPI.
+
+25
+00:02:32,215 --> 00:02:38,428
+Watch the percentage rise as you go.
+
+26
+00:02:38,478 --> 00:02:53,214
+Until every KPI has a comment, the overall
+comment box stays locked and tells you how
+
+27
+00:02:53,264 --> 00:02:55,650
+many are done.
+
+28
+00:02:56,300 --> 00:03:07,367
+Until you submit, you can still change any
+comment.
+
+29
+00:03:07,417 --> 00:03:15,650
+Just select Edit, update it, and save.
+
+30
+00:03:16,300 --> 00:03:21,233
+Now write your overall comment.
+
+31
+00:03:21,283 --> 00:03:33,450
+Summarise your progress across all your
+KPIs, your key achievements, and any
+
+32
+00:03:33,500 --> 00:03:40,201
+support you need for the rest of the year.
+
+33
+00:03:40,251 --> 00:03:50,650
+As soon as you type, the Submit assessment
+button becomes active.
+
+34
+00:03:51,300 --> 00:03:58,473
+When you're happy, select Submit
+assessment.
+
+35
+00:03:58,523 --> 00:04:10,293
+Your line manager gets an email letting
+them know it's ready for review.
+
+36
+00:04:10,343 --> 00:04:22,277
+Your button now shows Assessment
+submitted, and your comments are locked,
+
+37
+00:04:22,327 --> 00:04:30,650
+so make sure everything is final before
+you submit.
+
+38
+00:04:31,300 --> 00:04:35,396
+Step one now shows a tick.
+
+39
+00:04:35,446 --> 00:04:46,879
+Step two will update as your manager
+reviews each KPI, and their overall
+
+40
+00:04:46,929 --> 00:04:55,650
+feedback will appear here in the Manager
+feedback card.
+
+41
+00:04:56,300 --> 00:04:57,303
+Let's recap.
+
+42
+00:04:57,353 --> 00:05:01,868
+Open the Mid-Year Assessment tab and check
+the year.
+
+43
+00:05:01,918 --> 00:05:08,803
+Add a comment to every approved KPI, then
+write your overall comment and select
+
+44
+00:05:08,853 --> 00:05:10,383
+Submit assessment.
+
+45
+00:05:10,433 --> 00:05:15,650
+Your comments are then locked, and your
+manager is notified.
+
+46
+00:05:16,300 --> 00:05:20,166
+Your manager will now review your
+assessment.
+
+47
+00:05:20,216 --> 00:05:25,910
+When they're done, watch E06 to read and
+acknowledge the feedback.
+
+48
+00:05:25,960 --> 00:05:27,650
+Thanks for watching.
