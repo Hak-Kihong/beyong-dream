@@ -1,0 +1,68 @@
+1
+00:00:00,300 --> 00:00:06,937
+The end-year review works just like mid-
+year, with one extra button.
+
+2
+00:00:06,987 --> 00:00:09,650
+Let's go through it quickly.
+
+3
+00:00:10,300 --> 00:00:22,883
+Select the End-Year Review tab and choose
+a team member marked To review.
+
+4
+00:00:22,933 --> 00:00:34,650
+The progress steps appear at the top,
+followed by the review header.
+
+5
+00:00:35,300 --> 00:00:54,850
+At end-year, each KPI also has a View
+button, which opens the KPI details,
+
+6
+00:00:54,900 --> 00:01:04,650
+weight, status and comments together.
+
+7
+00:01:05,300 --> 00:01:26,734
+Read the employee's end-year self-
+assessment and add your comment for each
+
+8
+00:01:26,784 --> 00:01:27,880
+KPI.
+
+9
+00:01:27,930 --> 00:01:49,650
+Focus on final results against the target,
+and what to carry into next year.
+
+10
+00:01:50,300 --> 00:02:02,536
+Write your overall end-year review and
+select Submit review.
+
+11
+00:02:02,586 --> 00:02:19,531
+The employee receives an email asking them
+to acknowledge, and you can still update
+
+12
+00:02:19,581 --> 00:02:24,650
+the review until they do.
+
+13
+00:02:25,300 --> 00:02:31,850
+With the end-year review complete, you're
+ready to rate your team.
+
+14
+00:02:31,900 --> 00:02:32,650
+See M05.
+
+15
+00:02:32,700 --> 00:02:34,650
+Thanks for watching.

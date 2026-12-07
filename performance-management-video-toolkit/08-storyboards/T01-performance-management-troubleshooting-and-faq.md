@@ -1,0 +1,30 @@
+# T01 · Performance Management Troubleshooting and FAQ
+
+**Series:** All users · **Module:** KPI Setting, Rating, Manager Approval · **Template:** Troubleshooting & FAQ · **Duration:** 4:07 · **Format:** 16:9, 1920×1080, English
+
+**Audience:** Employees, line managers and HR  
+**Starting screen:** Title card "Troubleshooting & FAQ", then the relevant screens
+
+> Record only in the **training environment** with demo accounts (13 · Production Checklist). Scene timings already allow for the narration at ~145 words per minute.
+
+## Storyboard
+
+| Scene | Duration | Screen | Action | Navigation | Mouse Movement | Visual Highlight | Voice-over | On-screen Text | Transition |
+|---|---|---|---|---|---|---|---|---|---|
+| 1<br>0:00 | 12s | Branded opening title card (motion graphic, no app UI) | Play the animated opening (see 11 · AI prompts → Animated introduction). | None | None (cursor hidden) | Logo, module name, video title | Something not working as expected? Here are the most common questions about Performance Management, and how to fix them in seconds. | Your HR Partner · Performance Management  /  Performance Management Troubleshooting and FAQ | Fade through #F5F7FB into the first screen |
+| 2<br>0:12 | 30s | KPI Setting → year filter | Q1 - My KPIs or assessments are missing. | KPI Setting → Performance year | Change the Performance year from last year to the current year. | Performance year dropdown | Question one. My KPIs or assessment seem to be missing. First, check the year filter at the top right. Every tab shows one year at a time. If the Mid-Year or End-Year tab says there are no approved KPIs, your KPIs may still be pending approval, or the assessment may not be open yet. Check with your manager or HR. | Step 1/8 · Q1 · Check the year filter | Chapter card |
+| 3<br>0:42 | 30s | KPI form → Submit to manager | Q2 - I can't submit my KPIs. | KPI form | Show the disabled Submit button with no drafts; show the over-100% error. | Disabled Submit to manager; error Total weight would be X% | Question two. I can't submit my KPIs. Submit to manager is greyed out until you add at least one KPI to your draft list. If you see "Total weight would be more than one hundred percent", reduce a weight or remove a draft. And if you see "Please fill in all required KPI information", complete every field marked with a star. | Step 2/8 · Q2 · Drafts · 100% · required fields | Chapter card |
+| 4<br>1:12 | 25s | KPI Setting → My KPIs | Q3 - My drafts disappeared. | KPI form | Point at the draft list. | Draft list | Question three. My drafts disappeared. Drafts are only kept while the app is open. If you closed or refreshed it before submitting, add them again, and submit in the same session. | Step 3/8 · Q3 · Submit drafts before closing | Chapter card |
+| 5<br>1:37 | 30s | KPI list and assessment list | Q4 - I can't edit my KPI or comment. | My KPIs; Mid-Year Assessment | Hover over an Approved row (no Edit), then a submitted assessment (no Add/Edit). | Missing Edit buttons | Question four. I can't edit my KPI or my comment. Approved KPIs can't be edited. Ask your manager or HR if something has to change. Self-assessment comments lock once you select Submit assessment. | Step 4/8 · Q4 · Approved and submitted items are locked | Chapter card |
+| 6<br>2:07 | 30s | Manager Approval → Team KPI Setting | Q5 - Approve all pending doesn't work. | Manager Approval | Show the weight warning and the message after clicking Approve all pending. | Weight warning | Question five, for managers. Approve all pending doesn't work. It requires the employee's total weight to be exactly one hundred percent. Approve KPIs one by one, or ask the employee to adjust their weights. And remember, to reject, type your reason in the comment box first. | Step 5/8 · Q5 · Approve all = exactly 100% | Chapter card |
+| 7<br>2:37 | 25s | Left menu / Manager Approval team list | Q6 - I can't see Manager Approval, or someone is missing from my team. | Left menu | Point to the menu, then to "You have no direct reports in Microsoft 365." | Menu; empty team message | Question six. I can't see Manager Approval, or someone is missing from my team. Your team comes from your Microsoft 365 profile. If your direct reports aren't recorded there, contact HR to update your reporting line. | Step 6/8 · Q6 · Team = Microsoft 365 reporting line | Chapter card |
+| 8<br>3:02 | 30s | Rating → My Team Rating | Q7 - I can't add a rating. | Rating → My Team Rating | Change FY to last year to show "Not rated" disabled; back to current year. | Disabled Not rated; ✓ Submitted | Question seven. I can't add a rating. New ratings can only be added for the current year, so check the year at the top. If the button says Submitted, the rating is final and locked. If it says Edit rating, a rating is already saved, so just edit it. | Step 7/8 · Q7 · Current year only · Submitted = locked | Chapter card |
+| 9<br>3:32 | 25s | Rating → My Rating | Q8 - My rating doesn't appear. | Rating → My Rating | Hover over "Your rating will appear here once your manager submits it." | Message text | And question eight. My rating doesn't appear. Your rating shows on My Rating only once it has been finalised, not while your manager is still working on it. Check the year, and ask your manager or HR about the timeline. | Step 8/8 · Q8 · Ratings appear once finalised | Fade to closing |
+| 10<br>3:57 | 10s | Branded closing card (motion graphic) | Play the closing animation (see 11 · AI prompts → Closing animation). | None | None (cursor hidden) | ✓ success mark (#16A36A), next-video card | Still stuck? Contact HR with a screenshot of the message you see. Thanks for watching. | You're all set ✓ | Fade to black (end) |
+
+## Related production files
+
+- Voice-over: [09 · Voice-over Scripts](../09-voice-over-scripts.md#t01)
+- Recording steps: [10 · Screen Recording Instructions](../10-screen-recording-instructions.md#t01)
+- AI prompts: [11 · AI Video Generation Prompts](../11-ai-video-generation-prompts.md#t01)
+- Captions: [captions/T01.srt](../captions/T01.srt)

@@ -1,0 +1,226 @@
+1
+00:00:00,300 --> 00:00:03,255
+Something not working as expected?
+
+2
+00:00:03,305 --> 00:00:10,236
+Here are the most common questions about
+Performance Management, and how to fix
+
+3
+00:00:10,286 --> 00:00:11,650
+them in seconds.
+
+4
+00:00:12,300 --> 00:00:13,491
+Question one.
+
+5
+00:00:13,541 --> 00:00:17,405
+My KPIs or assessment seem to be missing.
+
+6
+00:00:17,455 --> 00:00:21,795
+First, check the year filter at the top
+right.
+
+7
+00:00:21,845 --> 00:00:25,136
+Every tab shows one year at a time.
+
+8
+00:00:25,186 --> 00:00:33,155
+If the Mid-Year or End-Year tab says there
+are no approved KPIs, your KPIs may still
+
+9
+00:00:33,205 --> 00:00:38,786
+be pending approval, or the assessment may
+not be open yet.
+
+10
+00:00:38,836 --> 00:00:41,650
+Check with your manager or HR.
+
+11
+00:00:42,300 --> 00:00:43,452
+Question two.
+
+12
+00:00:43,502 --> 00:00:45,578
+I can't submit my KPIs.
+
+13
+00:00:45,628 --> 00:00:53,159
+Submit to manager is greyed out until you
+add at least one KPI to your draft list.
+
+14
+00:00:53,209 --> 00:01:00,648
+If you see "Total weight would be more
+than one hundred percent", reduce a weight
+
+15
+00:01:00,698 --> 00:01:02,312
+or remove a draft.
+
+16
+00:01:02,362 --> 00:01:09,339
+And if you see "Please fill in all
+required KPI information", complete every
+
+17
+00:01:09,389 --> 00:01:11,650
+field marked with a star.
+
+18
+00:01:12,300 --> 00:01:14,341
+Question three.
+
+19
+00:01:14,391 --> 00:01:17,409
+My drafts disappeared.
+
+20
+00:01:17,459 --> 00:01:23,404
+Drafts are only kept while the app is
+open.
+
+21
+00:01:23,454 --> 00:01:34,280
+If you closed or refreshed it before
+submitting, add them again, and submit in
+
+22
+00:01:34,330 --> 00:01:36,650
+the same session.
+
+23
+00:01:37,300 --> 00:01:39,394
+Question four.
+
+24
+00:01:39,444 --> 00:01:44,600
+I can't edit my KPI or my comment.
+
+25
+00:01:44,650 --> 00:01:49,194
+Approved KPIs can't be edited.
+
+26
+00:01:49,244 --> 00:01:56,850
+Ask your manager or HR if something has to
+change.
+
+27
+00:01:56,900 --> 00:02:06,650
+Self-assessment comments lock once you
+select Submit assessment.
+
+28
+00:02:07,300 --> 00:02:10,288
+Question five, for managers.
+
+29
+00:02:10,338 --> 00:02:13,868
+Approve all pending doesn't work.
+
+30
+00:02:13,918 --> 00:02:21,896
+It requires the employee's total weight to
+be exactly one hundred percent.
+
+31
+00:02:21,946 --> 00:02:29,381
+Approve KPIs one by one, or ask the
+employee to adjust their weights.
+
+32
+00:02:29,431 --> 00:02:36,650
+And remember, to reject, type your reason
+in the comment box first.
+
+33
+00:02:37,300 --> 00:02:38,746
+Question six.
+
+34
+00:02:38,796 --> 00:02:46,227
+I can't see Manager Approval, or someone
+is missing from my team.
+
+35
+00:02:46,277 --> 00:02:51,752
+Your team comes from your Microsoft 365
+profile.
+
+36
+00:02:51,802 --> 00:03:01,075
+If your direct reports aren't recorded
+there, contact HR to update your reporting
+
+37
+00:03:01,125 --> 00:03:01,650
+line.
+
+38
+00:03:02,300 --> 00:03:04,057
+Question seven.
+
+39
+00:03:04,107 --> 00:03:06,588
+I can't add a rating.
+
+40
+00:03:06,638 --> 00:03:15,745
+New ratings can only be added for the
+current year, so check the year at the
+
+41
+00:03:15,795 --> 00:03:16,227
+top.
+
+42
+00:03:16,277 --> 00:03:23,577
+If the button says Submitted, the rating
+is final and locked.
+
+43
+00:03:23,627 --> 00:03:31,650
+If it says Edit rating, a rating is
+already saved, so just edit it.
+
+44
+00:03:32,300 --> 00:03:34,406
+And question eight.
+
+45
+00:03:34,456 --> 00:03:37,243
+My rating doesn't appear.
+
+46
+00:03:37,293 --> 00:03:46,096
+Your rating shows on My Rating only once
+it has been finalised, not while your
+
+47
+00:03:46,146 --> 00:03:49,614
+manager is still working on it.
+
+48
+00:03:49,664 --> 00:03:56,650
+Check the year, and ask your manager or HR
+about the timeline.
+
+49
+00:03:57,300 --> 00:03:58,593
+Still stuck?
+
+50
+00:03:58,643 --> 00:04:04,412
+Contact HR with a screenshot of the
+message you see.
+
+51
+00:04:04,462 --> 00:04:06,650
+Thanks for watching.

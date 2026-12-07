@@ -1,0 +1,31 @@
+# M03 · Conducting the Mid-Year Review
+
+**Series:** Line Manager · **Module:** Manager Approval → Mid-Year Review · **Template:** Full tutorial (5–10 min) · **Duration:** 5:16 · **Format:** 16:9, 1920×1080, English
+
+**Audience:** Line managers  
+**Starting screen:** Manager Approval → Mid-Year Review
+
+> Record only in the **training environment** with demo accounts (13 · Production Checklist). Scene timings already allow for the narration at ~145 words per minute.
+
+## Storyboard
+
+| Scene | Duration | Screen | Action | Navigation | Mouse Movement | Visual Highlight | Voice-over | On-screen Text | Transition |
+|---|---|---|---|---|---|---|---|---|---|
+| 1<br>0:00 | 12s | Branded opening title card (motion graphic, no app UI) | Play the animated opening (see 11 · AI prompts → Animated introduction). | None | None (cursor hidden) | Logo, module name, video title | The mid-year review is your chance to recognise progress and redirect where needed. Here's how to complete it in Manager Approval. | Your HR Partner · Performance Management  /  Conducting the Mid-Year Review | Fade through #F5F7FB into the first screen |
+| 2<br>0:12 | 25s | Manager Approval → Mid-Year Review | Open the tab and select the employee. | Manager Approval → tab Mid-Year Review → team list | Click Mid-Year Review. Click Alex Demo (To review). | Status pill To review | When an employee submits their mid-year self-assessment, you'll receive an email. In Manager Approval, select the Mid-Year Review tab. Anyone marked To review is waiting for you. Select them. | Step 1/8 · To review = ready for you | Cut |
+| 3<br>0:37 | 35s | Mid-Year Review hero and steps | Explain the hero and steps. | Top of the panel | Hover over the status sentence, the % review completed, then each step. | Status sentence; % your review completed; step cards | The header tells you exactly where things stand. Right now, the self-assessment is submitted and it's time to add your comments. The percentage tracks your own progress, and the three steps show the employee's submission, your review, and their acknowledgement. | Step 2/8 · Your progress · their progress | Cut |
+| 4<br>1:12 | 30s | KPI review list | Walk through a KPI row. | KPI review card | Hover over the Needs comment pill and the Employee self-assessment box. | Needs comment pill; Employee self-assessment box | Each approved KPI shows the employee's self-assessment. Needs comment means you haven't added your feedback yet. | Step 3/8 · Read their view first | Cut |
+| 5<br>1:42 | 45s | Manager comment pop-up | Add a comment on KPI 1. | Row 1 → Add | Click Add. Type into Your comment. Click Save comment. | Pop-up header MID-YEAR REVIEW · name; employee self-assessment block; hint text | Select Add. The pop-up shows the employee's own assessment for reference. Write your feedback on results, strengths and areas to develop for this KPI, and select Save comment. The employee can see each comment as soon as you save it, so write it as you'd say it to them. | Step 4/8 · Results · strengths · areas to develop | Cut |
+| 6<br>2:27 | 30s | KPI review list | Comment on KPIs 2 and 3 (sped up). | Rows 2 and 3 → Add | Repeat Add → type → Save comment. | % your review completed rising | Repeat for every KPI. Your progress percentage rises with each comment. | Step 5/8 · Comment on every KPI | Speed ramp |
+| 7<br>2:57 | 40s | Side panel - EMPLOYEE OVERALL COMMENT / Your overall review | Read the employee's overall comment and write the overall review. | Right-hand side | Hover over the employee's overall comment. Click Your overall review and type. | Both cards | On the right, read the employee's overall comment. Then write your overall review. Summarise their strengths, results so far, and the development areas to focus on for the rest of the year. | Step 6/8 · Summarise strengths, results and development areas | Cut |
+| 8<br>3:37 | 40s | Your overall review card | Submit the review. | Side panel | Click ✓ Submit review. | Success message; status pill → Reviewed; button → Update review | Select Submit review. The button is only active once every KPI has your comment and your overall review is filled in. The employee receives an email asking them to read and acknowledge your feedback, and their status changes to Reviewed. | Step 7/8 · Submit review → employee asked to acknowledge | Cut |
+| 9<br>4:17 | 30s | Mid-Year Review hero | Explain editing before and after acknowledgement. | Hero | Hover over the status sentence and the Update review button. | Status sentence: you can still edit | Until the employee acknowledges, you can still edit your comments and select Update review. Doing so emails the employee again. Once they acknowledge, the status becomes Acknowledged and your review is locked. | Step 8/8 · Editable until acknowledged | Fade to closing |
+| 10<br>4:47 | 19s | Recap checklist (motion graphic over a blurred final app screen) | Animate the recap checklist; each item ticks in turn. | None | None (cursor hidden) | Checklist items tick green (#16A36A) in sync with the narration | Let's recap. Select the team member marked To review, read their self-assessment, and comment on every KPI. Then write your overall review and select Submit review. You can update it until the employee acknowledges. | Recap  ·  Select the person showing To review  ·  Read the status sentence, % complete and steps  ·  Add your comment to each KPI after reading the employee's self-assessment  ·  Read the employee's overall comment and write your overall review  ·  … | Fade to the closing card |
+| 11<br>5:06 | 10s | Branded closing card (motion graphic) | Play the closing animation (see 11 · AI prompts → Closing animation). | None | None (cursor hidden) | ✓ success mark (#16A36A), next-video card | After your review, the employee acknowledges. You'll see their status change to Acknowledged. Thanks for watching. | You're all set ✓  ·  Up next: M04 Conducting the End-Year Review | Fade to black (end) |
+
+## Related production files
+
+- Voice-over: [09 · Voice-over Scripts](../09-voice-over-scripts.md#m03)
+- Recording steps: [10 · Screen Recording Instructions](../10-screen-recording-instructions.md#m03)
+- AI prompts: [11 · AI Video Generation Prompts](../11-ai-video-generation-prompts.md#m03)
+- Captions: [captions/M03.srt](../captions/M03.srt)

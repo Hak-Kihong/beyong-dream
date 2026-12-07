@@ -1,0 +1,197 @@
+1
+00:00:00,300 --> 00:00:06,930
+The mid-year review is your chance to
+recognise progress and redirect where
+
+2
+00:00:06,980 --> 00:00:07,553
+needed.
+
+3
+00:00:07,603 --> 00:00:11,650
+Here's how to complete it in Manager
+Approval.
+
+4
+00:00:12,300 --> 00:00:22,763
+When an employee submits their mid-year
+self-assessment, you'll receive an email.
+
+5
+00:00:22,813 --> 00:00:29,512
+In Manager Approval, select the Mid-Year
+Review tab.
+
+6
+00:00:29,562 --> 00:00:35,093
+Anyone marked To review is waiting for
+you.
+
+7
+00:00:35,143 --> 00:00:36,650
+Select them.
+
+8
+00:00:37,300 --> 00:00:43,675
+The header tells you exactly where things
+stand.
+
+9
+00:00:43,725 --> 00:00:52,911
+Right now, the self-assessment is
+submitted and it's time to add your
+
+10
+00:00:52,961 --> 00:00:54,115
+comments.
+
+11
+00:00:54,165 --> 00:01:04,824
+The percentage tracks your own progress,
+and the three steps show the employee's
+
+12
+00:01:04,874 --> 00:01:11,650
+submission, your review, and their
+acknowledgement.
+
+13
+00:01:12,300 --> 00:01:26,818
+Each approved KPI shows the employee's
+self-assessment.
+
+14
+00:01:26,868 --> 00:01:41,650
+Needs comment means you haven't added your
+feedback yet.
+
+15
+00:01:42,300 --> 00:01:44,093
+Select Add.
+
+16
+00:01:44,143 --> 00:01:54,313
+The pop-up shows the employee's own
+assessment for reference.
+
+17
+00:01:54,363 --> 00:02:07,717
+Write your feedback on results, strengths
+and areas to develop for this KPI, and
+
+18
+00:02:07,767 --> 00:02:11,068
+select Save comment.
+
+19
+00:02:11,118 --> 00:02:24,807
+The employee can see each comment as soon
+as you save it, so write it as you'd say
+
+20
+00:02:24,857 --> 00:02:26,650
+it to them.
+
+21
+00:02:27,300 --> 00:02:36,070
+Repeat for every KPI.
+
+22
+00:02:36,120 --> 00:02:56,650
+Your progress percentage rises with each
+comment.
+
+23
+00:02:57,300 --> 00:03:07,841
+On the right, read the employee's overall
+comment.
+
+24
+00:03:07,891 --> 00:03:14,408
+Then write your overall review.
+
+25
+00:03:14,458 --> 00:03:32,202
+Summarise their strengths, results so far,
+and the development areas to focus on for
+
+26
+00:03:32,252 --> 00:03:36,650
+the rest of the year.
+
+27
+00:03:37,300 --> 00:03:40,801
+Select Submit review.
+
+28
+00:03:40,851 --> 00:03:54,498
+The button is only active once every KPI
+has your comment and your overall review
+
+29
+00:03:54,548 --> 00:03:56,696
+is filled in.
+
+30
+00:03:56,746 --> 00:04:11,070
+The employee receives an email asking them
+to read and acknowledge your feedback, and
+
+31
+00:04:11,120 --> 00:04:16,650
+their status changes to Reviewed.
+
+32
+00:04:17,300 --> 00:04:29,096
+Until the employee acknowledges, you can
+still edit your comments and select Update
+
+33
+00:04:29,146 --> 00:04:30,095
+review.
+
+34
+00:04:30,145 --> 00:04:35,090
+Doing so emails the employee again.
+
+35
+00:04:35,140 --> 00:04:46,650
+Once they acknowledge, the status becomes
+Acknowledged and your review is locked.
+
+36
+00:04:47,300 --> 00:04:48,296
+Let's recap.
+
+37
+00:04:48,346 --> 00:04:55,534
+Select the team member marked To review,
+read their self-assessment, and comment on
+
+38
+00:04:55,584 --> 00:04:56,406
+every KPI.
+
+39
+00:04:56,456 --> 00:05:01,290
+Then write your overall review and select
+Submit review.
+
+40
+00:05:01,340 --> 00:05:05,650
+You can update it until the employee
+acknowledges.
+
+41
+00:05:06,300 --> 00:05:10,027
+After your review, the employee
+acknowledges.
+
+42
+00:05:10,077 --> 00:05:13,971
+You'll see their status change to
+Acknowledged.
+
+43
+00:05:14,021 --> 00:05:15,650
+Thanks for watching.

@@ -1,0 +1,639 @@
+# Line manager video series: single source of truth.
+
+- id: M01
+  title: Your Manager Approval Dashboard
+  series: manager
+  module: Manager Approval
+  template: quick
+  audience: Line managers (anyone with direct reports in Microsoft 365)
+  objectives:
+    - Open Manager Approval and understand its layout
+    - Use the year filter, Refresh and the three tabs
+    - Read each team member's status to see who needs action
+  prerequisites:
+    - Direct reports correctly recorded in Microsoft 365
+    - "Demo only: Morgan Demo manages Alex Demo and Jamie Demo"
+  starting_screen: Manager Approval → Team KPI Setting
+  steps:
+    - Select Manager Approval in the left menu
+    - Check the year filter and Refresh
+    - Switch between Team KPI Setting, Mid-Year Review and End-Year Review
+    - Read the status on each team member card
+    - Select a team member, then reopen the team list with the ☰ button
+  outcome: The manager can see, for each phase, which team members need their action.
+  mistakes:
+    - Not seeing the menu. It appears only if your direct reports are recorded in Microsoft 365. Contact HR or IT if your team is missing.
+    - Looking for IDP approvals here. They stay in Individual Development Plan → Manager Approval.
+    - Forgetting that the year filter applies to every tab.
+  closing: Next, watch M02 to review and approve your team's KPIs.
+  intro_vo: >-
+    As a line manager, Manager Approval is your control centre for the performance year. Let's take a tour.
+  scenes:
+    - dur: 25
+      screen: Manager Approval → Team KPI Setting
+      action: Open Manager Approval.
+      nav: Left menu → Manager Approval
+      mouse: Click Manager Approval. Hover over the title and subtitle.
+      highlight: Menu item and page header
+      vo: >-
+        Select Manager Approval in the left menu. It only appears if you have direct reports. When it opens, the
+        app loads your direct reports from Microsoft 365, together with their KPIs and assessments.
+      text: Manager Approval - for people managers
+      transition: Cut
+      rec:
+        result: The header reads Manager Approval and the team list shows the demo team.
+    - dur: 25
+      screen: Manager Approval header
+      action: Show the year filter, Refresh and the IDP note.
+      nav: Header
+      mouse: Hover over the year dropdown, click Refresh, hover over the IDP note.
+      highlight: Year dropdown, Refresh button, IDP note
+      vo: >-
+        The year filter at the top controls which performance year you're reviewing. Refresh reloads the latest
+        data. And as this note explains, development plan approvals aren't here. They stay in the Individual
+        Development Plan area.
+      text: Year · Refresh
+      transition: Cut
+      rec:
+        result: The list reloads after Refresh.
+    - dur: 40
+      screen: Team members panel
+      action: Explain the team list and statuses on each tab.
+      nav: Tabs Team KPI Setting → Mid-Year Review → End-Year Review
+      mouse: On each tab hover over the status pill on two cards.
+      highlight: Status pills - "1 pending", Up to date, To review, Not submitted, Reviewed, Acknowledged
+      vo: >-
+        On the left is your team. Each person shows a status for the tab you're on. On Team KPI Setting, you'll
+        see how many KPIs are pending, or Up to date. On the review tabs, you'll see Not submitted, To review,
+        Reviewed or Acknowledged. People who are waiting for you are always listed first, so start at the top.
+      text: Waiting for you = listed first
+      transition: Cut
+      rec:
+        result: Statuses change with each tab.
+        callout: To review and "pending" = your action
+        pause: 1 second per tab
+    - dur: 25
+      screen: Team members panel
+      action: Search for a team member.
+      nav: Search team member...
+      mouse: Type "Jamie", then clear.
+      highlight: Search box and the direct report count
+      vo: >-
+        If you have a large team, type a name in the search box. The count shows how many direct reports you
+        have.
+      text: Search your team
+      transition: Cut
+      rec:
+        enter: Jamie
+    - dur: 35
+      screen: Employee detail
+      action: Select a person, then reopen the list.
+      nav: Team list → Alex Demo; ☰ button
+      mouse: Click Alex Demo. The panel collapses. Click the ☰ (horizontal lines) button to reopen it.
+      highlight: Employee header (photo, job, status); ☰ button
+      vo: >-
+        Select a team member to open their details. The team list folds away to give you more space. To pick
+        someone else, select this menu button to bring the list back.
+      text: Select a person · ☰ to switch
+      transition: Fade to closing
+      rec:
+        result: The detail header shows Alex Demo's name, job and status.
+        callout: ☰ re-opens the team list
+
+- id: M02
+  title: Reviewing, Approving and Rejecting Team KPIs
+  series: manager
+  module: Manager Approval → Team KPI Setting
+  template: full
+  audience: Line managers
+  objectives:
+    - Review each pending KPI for quality and weight
+    - Approve KPIs individually or all at once
+    - Reject a KPI with a clear comment
+    - Understand the 100% weight rule and the emails sent
+  prerequisites:
+    - Watched M01
+    - "Demo only: Alex Demo has submitted DEMO-KPI-1, 2 and 3 (draft version); Jamie Demo has submitted 2 KPIs totalling 100%"
+  starting_screen: Manager Approval → Team KPI Setting, team list open
+  demo_data:
+    - REJECT-COMMENT and APPROVE-ALL-COMMENT from the Demo Data Sheet
+  steps:
+    - Open the email KPI Submission for Approval and go to Manager Approval → Team KPI Setting
+    - Select the team member with "n pending"
+    - Check the stats line and the weight warning
+    - Read each KPI's details, weight, due date and status
+    - Approve good KPIs with ✓ Approve
+    - Type a reason in the comment box and select Reject on KPIs that need changes
+    - For a complete 100% set, use ✓ Approve all pending
+  outcome: Pending KPIs are approved or returned with clear feedback, and employees are notified where applicable.
+  mistakes:
+    - Selecting Reject without a comment. The app asks for the reason first.
+    - Trying Approve all pending when the total weight is not 100%. It is blocked.
+    - Reusing the previous comment. The comment box isn't cleared after a single rejection.
+    - Expecting to undo an approval. Approved KPIs can't be changed in the app.
+  closing: Approved KPIs flow into the mid-year and end-year assessments. Next, see M03 for the mid-year review.
+  recap_vo: >-
+    Let's recap. Start with the team members marked pending and check the total weight. Approve good KPIs one by one, or all at once when the total is exactly one hundred percent. To reject, write a clear reason first, and clear the comment box afterwards.
+  intro_vo: >-
+    When your team submits their KPIs, it's your job to make sure they're clear, measurable and add up to one
+    hundred percent. In this video you'll approve, reject, and approve all at once.
+  scenes:
+    - dur: 25
+      screen: Outlook email → Manager Approval
+      action: Show the KPI Submission for Approval email, then open the app.
+      nav: Left menu → Manager Approval → tab Team KPI Setting
+      mouse: Show the email. Switch to the app. Click Manager Approval.
+      highlight: Email subject; Team KPI Setting tab
+      vo: >-
+        When a team member submits KPIs, you'll get an email titled KPI Submission for Approval. Open Your HR
+        Partner, go to Manager Approval, and stay on the Team KPI Setting tab.
+      text: KPI Submission for Approval
+      transition: Cross-dissolve
+      rec:
+        callout: Blur mailbox details
+    - dur: 20
+      screen: Team members panel
+      action: Select the employee with pending KPIs.
+      nav: Team list
+      mouse: Click Alex Demo (status "3 pending").
+      highlight: Status pill "3 pending"
+      vo: >-
+        People with pending KPIs are at the top of your list. Select the team member to review.
+      text: Start with "pending"
+      transition: Cut
+      rec:
+        result: The KPI panel for Alex Demo opens.
+    - dur: 35
+      screen: KPI review panel
+      action: Explain the stats line and the weight warning.
+      nav: Top of the panel
+      mouse: Hover over the stats line, then the warning if shown.
+      highlight: "Total weight: 100% · 3 pending · 0 approved · 0 rejected"
+      vo: >-
+        The summary line shows the total weight of the employee's KPIs and how many are pending, approved and
+        rejected. If the total isn't exactly one hundred percent, a warning appears, a reminder to ask the
+        employee to adjust before you approve everything.
+      text: Check the total weight first
+      transition: Cut
+      rec:
+        zoom: 140% on the stats line
+        callout: The warning appears when the total ≠ 100%
+    - dur: 35
+      screen: KPI review panel → KPI rows
+      action: Read each KPI.
+      nav: KPI list
+      mouse: Hover over the title, details, and the Related · Weight · Due · Status line of each row.
+      highlight: KPI row content
+      vo: >-
+        Pending KPIs are listed first. For each one, read the title and details. Is it specific? Is it
+        measurable? Check the weight, the due date and the status. Here, the first two KPIs are clear. The third
+        says "Improve processes", which isn't measurable yet.
+      text: Specific · measurable · weighted · dated
+      transition: Cut
+    - dur: 30
+      screen: KPI row
+      action: Approve KPI 1 and KPI 2 individually.
+      nav: Rows 1 and 2
+      mouse: Click ✓ Approve on DEMO-KPI-1, then on DEMO-KPI-2.
+      highlight: ✓ Approve button; pill turns green
+      vo: >-
+        To approve a single KPI, select Approve. The status changes to Approved straight away. Approving one KPI at
+        a time doesn't send the employee an email, so let them know, or use Approve all pending when the whole set
+        is ready.
+      text: ✓ Approve - one KPI at a time
+      transition: Cut
+      rec:
+        result: "Message: KPI approved. Pills turn green; stats show 2 approved."
+        pause: 1 second after each approval
+    - dur: 45
+      screen: KPI review panel → comment box → KPI 3
+      action: Type the rejection reason, then reject KPI 3.
+      nav: Comment to employee box; row 3 → Reject
+      mouse: Click the comment box and type. Scroll up and click Reject on DEMO-KPI-3.
+      highlight: Comment label (required when rejecting); Reject button
+      vo: >-
+        To send a KPI back, first type your reason in the comment box below the list. Be specific about what
+        needs to change. Then select Reject on that KPI. If the comment box is empty, the app will ask you for a
+        reason first. The KPI is marked Rejected, and the employee receives an email with your comment.
+      text: Comment first → then Reject
+      transition: Cut
+      rec:
+        enter: REJECT-COMMENT
+        result: "Message: KPI rejected and the employee has been notified. The pill turns red."
+        pause: 2 seconds
+        callout: Training environment only - this sends a real email
+    - dur: 20
+      screen: Comment box
+      action: Clear the comment box.
+      nav: Comment to employee
+      mouse: Select all the text in the box and delete it.
+      highlight: Comment box
+      vo: >-
+        Your comment stays in the box after a single rejection, so clear it before your next action. That way it
+        isn't sent to anyone else by mistake.
+      text: Tip - clear the box after rejecting
+      transition: Cut
+      rec:
+        callout: Not cleared automatically
+    - dur: 25
+      screen: Team list → Jamie Demo
+      action: Switch to the second employee.
+      nav: ☰ → Jamie Demo
+      mouse: Click ☰, then Jamie Demo.
+      highlight: "Stats line: Total weight 100% · 2 pending"
+      vo: >-
+        Now let's look at Jamie. Both KPIs are clear, and the total weight is exactly one hundred percent. When a
+        whole set is ready, you can approve everything in one go.
+      text: Complete set at 100%
+      transition: Cut
+    - dur: 40
+      screen: Bulk action buttons
+      action: Approve all pending with an optional comment.
+      nav: Below the comment box
+      mouse: Type an optional comment. Click ✓ Approve all pending.
+      highlight: ✓ Approve all pending; Reject all pending
+      vo: >-
+        Add an optional comment, then select Approve all pending. This only works when the total weight is
+        exactly one hundred percent. Otherwise the app asks you to approve one by one, or have the employee
+        adjust. The employee receives an email confirming the approval, including your comment. Reject all pending
+        works the same way, but a comment is required.
+      text: ✓ Approve all pending · requires 100%
+      transition: Cut
+      rec:
+        enter: APPROVE-ALL-COMMENT
+        result: "Message: 2 KPI(s) approved. The status on Jamie's card becomes Up to date."
+        pause: 2 seconds
+    - dur: 25
+      screen: Team members panel
+      action: Show updated statuses.
+      nav: ☰ → team list
+      mouse: Hover over Alex Demo (Up to date) and Jamie Demo (Up to date).
+      highlight: Status pills
+      vo: >-
+        Back in your team list, statuses update immediately. When Alex fixes and resubmits the rejected KPI, it
+        will show as pending again for you to approve.
+      text: Resubmitted KPIs return as "pending"
+      transition: Fade to closing
+
+- id: M03
+  title: Conducting the Mid-Year Review
+  series: manager
+  module: Manager Approval → Mid-Year Review
+  template: full
+  audience: Line managers
+  objectives:
+    - Find team members whose mid-year self-assessment is ready
+    - Add a comment to every approved KPI
+    - Write and submit the overall review
+    - Know what happens before and after the employee acknowledges
+  prerequisites:
+    - Employee has submitted the mid-year self-assessment (E04)
+    - "Demo only: Alex Demo's mid-year assessment is submitted"
+  starting_screen: Manager Approval → Mid-Year Review
+  demo_data:
+    - MY-MGR-1..3 and MY-MGR-OVERALL from the Demo Data Sheet
+  steps:
+    - Select the person showing To review
+    - Read the status sentence, % complete and steps
+    - Add your comment to each KPI after reading the employee's self-assessment
+    - Read the employee's overall comment and write your overall review
+    - Select ✓ Submit review
+  outcome: The mid-year review is submitted and the employee is asked by email to acknowledge it.
+  mistakes:
+    - Trying to comment before the employee submits. Add buttons appear only after submission.
+    - Submitting with a KPI missing a comment. The app tells you how many are missing.
+    - Not discussing the feedback in person before the employee acknowledges.
+    - Waiting too long. After the employee acknowledges, your review is locked.
+  closing: After your review, the employee acknowledges. You'll see their status change to Acknowledged.
+  recap_vo: >-
+    Let's recap. Select the team member marked To review, read their self-assessment, and comment on every KPI. Then write your overall review and select Submit review. You can update it until the employee acknowledges.
+  intro_vo: >-
+    The mid-year review is your chance to recognise progress and redirect where needed. Here's how to complete it
+    in Manager Approval.
+  scenes:
+    - dur: 25
+      screen: Manager Approval → Mid-Year Review
+      action: Open the tab and select the employee.
+      nav: Manager Approval → tab Mid-Year Review → team list
+      mouse: Click Mid-Year Review. Click Alex Demo (To review).
+      highlight: Status pill To review
+      vo: >-
+        When an employee submits their mid-year self-assessment, you'll receive an email. In Manager Approval,
+        select the Mid-Year Review tab. Anyone marked To review is waiting for you. Select them.
+      text: To review = ready for you
+      transition: Cut
+    - dur: 35
+      screen: Mid-Year Review hero and steps
+      action: Explain the hero and steps.
+      nav: Top of the panel
+      mouse: Hover over the status sentence, the % review completed, then each step.
+      highlight: Status sentence; % your review completed; step cards
+      vo: >-
+        The header tells you exactly where things stand. Right now, the self-assessment is submitted and it's time
+        to add your comments. The percentage tracks your own progress, and the three steps show the employee's
+        submission, your review, and their acknowledgement.
+      text: Your progress · their progress
+      transition: Cut
+    - dur: 30
+      screen: KPI review list
+      action: Walk through a KPI row.
+      nav: KPI review card
+      mouse: Hover over the Needs comment pill and the Employee self-assessment box.
+      highlight: Needs comment pill; Employee self-assessment box
+      vo: >-
+        Each approved KPI shows the employee's self-assessment. Needs comment means you haven't added your
+        feedback yet.
+      text: Read their view first
+      transition: Cut
+    - dur: 45
+      screen: Manager comment pop-up
+      action: Add a comment on KPI 1.
+      nav: Row 1 → Add
+      mouse: Click Add. Type into Your comment. Click Save comment.
+      highlight: Pop-up header MID-YEAR REVIEW · name; employee self-assessment block; hint text
+      vo: >-
+        Select Add. The pop-up shows the employee's own assessment for reference. Write your feedback on
+        results, strengths and areas to develop for this KPI, and select Save comment. The employee can see each
+        comment as soon as you save it, so write it as you'd say it to them.
+      text: Results · strengths · areas to develop
+      transition: Cut
+      rec:
+        enter: MY-MGR-1
+        result: "Message: Your comment has been saved. The pill shows Commented."
+        pause: 2 seconds
+        callout: Employees see per-KPI comments immediately
+    - dur: 30
+      screen: KPI review list
+      action: Comment on KPIs 2 and 3 (sped up).
+      nav: Rows 2 and 3 → Add
+      mouse: Repeat Add → type → Save comment.
+      highlight: "% your review completed rising"
+      vo: >-
+        Repeat for every KPI. Your progress percentage rises with each comment.
+      text: Comment on every KPI
+      transition: Speed ramp
+      rec:
+        enter: MY-MGR-2, MY-MGR-3
+    - dur: 40
+      screen: Side panel - EMPLOYEE OVERALL COMMENT / Your overall review
+      action: Read the employee's overall comment and write the overall review.
+      nav: Right-hand side
+      mouse: Hover over the employee's overall comment. Click Your overall review and type.
+      highlight: Both cards
+      vo: >-
+        On the right, read the employee's overall comment. Then write your overall review. Summarise their
+        strengths, results so far, and the development areas to focus on for the rest of the year.
+      text: Summarise strengths, results and development areas
+      transition: Cut
+      rec:
+        enter: MY-MGR-OVERALL
+        result: ✓ Submit review becomes enabled.
+    - dur: 40
+      screen: Your overall review card
+      action: Submit the review.
+      nav: Side panel
+      mouse: Click ✓ Submit review.
+      highlight: Success message; status pill → Reviewed; button → Update review
+      vo: >-
+        Select Submit review. The button is only active once every KPI has your comment and your overall review
+        is filled in. The employee receives an email asking them to read and acknowledge your feedback, and their
+        status changes to Reviewed.
+      text: Submit review → employee asked to acknowledge
+      transition: Cut
+      rec:
+        result: "Message: Review submitted. Alex Demo can now acknowledge it."
+        pause: 2 seconds
+        callout: Training environment only - this sends a real email
+    - dur: 30
+      screen: Mid-Year Review hero
+      action: Explain editing before and after acknowledgement.
+      nav: Hero
+      mouse: Hover over the status sentence and the Update review button.
+      highlight: "Status sentence: you can still edit"
+      vo: >-
+        Until the employee acknowledges, you can still edit your comments and select Update review. Doing so
+        emails the employee again. Once they acknowledge, the status becomes Acknowledged and your review is
+        locked.
+      text: Editable until acknowledged
+      transition: Fade to closing
+
+- id: M04
+  title: Conducting the End-Year Review
+  series: manager
+  module: Manager Approval → End-Year Review
+  template: quick
+  audience: Line managers
+  objectives:
+    - Complete the end-year review using the same steps as mid-year
+    - Use the View button for full KPI details
+  prerequisites:
+    - Watched M03
+    - "Demo only: Alex Demo's end-year assessment is submitted"
+  starting_screen: Manager Approval → End-Year Review
+  demo_data:
+    - EY-MGR-1..3 and EY-MGR-OVERALL
+  steps:
+    - Select the person showing To review
+    - View and comment on each KPI
+    - Write your overall review and select ✓ Submit review
+  outcome: The end-year review is submitted and the employee is asked to acknowledge.
+  mistakes:
+    - Commenting before the employee has submitted their whole assessment. Wait for To review.
+    - Confusing the Mid-Year and End-Year tabs. Check the END-YEAR REVIEW eyebrow.
+  closing: With the end-year review complete, you're ready to rate your team. See M05.
+  intro_vo: >-
+    The end-year review works just like mid-year, with one extra button. Let's go through it quickly.
+  scenes:
+    - dur: 25
+      screen: Manager Approval → End-Year Review
+      action: Open the tab and select the employee.
+      nav: Tab End-Year Review → Alex Demo (To review)
+      mouse: Click End-Year Review, then Alex Demo.
+      highlight: Status To review; eyebrow END-YEAR REVIEW
+      vo: >-
+        Select the End-Year Review tab and choose a team member marked To review. The progress steps appear at
+        the top, followed by the review header.
+      text: End-Year Review
+      transition: Cut
+    - dur: 30
+      screen: KPI review list → View pop-up
+      action: Open View on a KPI.
+      nav: Row 1 → View
+      mouse: Click View, hover over the fields, then close.
+      highlight: View button and pop-up
+      vo: >-
+        At end-year, each KPI also has a View button, which opens the KPI details, weight, status and comments
+        together.
+      text: View = full KPI details
+      transition: Cut
+      rec:
+        callout: Verify the pop-up content in the test environment first (QA flag F-04)
+    - dur: 45
+      screen: Manager comment pop-up
+      action: Comment on each KPI (first in full, others sped up).
+      nav: Rows → Add
+      mouse: Add → type → Save comment, three times.
+      highlight: Pop-up header END-YEAR REVIEW · name
+      vo: >-
+        Read the employee's end-year self-assessment and add your comment for each KPI. Focus on final results
+        against the target, and what to carry into next year.
+      text: Final results · next year
+      transition: Speed ramp
+      rec:
+        enter: EY-MGR-1..3
+        result: All KPIs show Commented.
+    - dur: 35
+      screen: Your overall review card
+      action: Write the overall review and submit.
+      nav: Side panel
+      mouse: Type the overall review. Click ✓ Submit review.
+      highlight: Success message; status → Reviewed
+      vo: >-
+        Write your overall end-year review and select Submit review. The employee receives an email asking them
+        to acknowledge, and you can still update the review until they do.
+      text: Submit review
+      transition: Fade to closing
+      rec:
+        enter: EY-MGR-OVERALL
+        result: "Message: Review submitted. Alex Demo can now acknowledge it."
+
+- id: M05
+  title: Rating Your Team's Performance
+  series: manager
+  module: Rating → My Team Rating / Team Structure
+  template: full
+  audience: Line managers
+  objectives:
+    - Read team rating progress and filter by status
+    - Add and edit a performance rating using the five-point scale
+    - Understand Saved and Submitted, and when ratings become visible to employees
+    - Use Team Structure to rate from the org chart
+  prerequisites:
+    - End-year reviews completed (M04)
+    - Rating is possible only for the current calendar year
+    - "Demo only: Morgan Demo's direct reports have no rating for the current year"
+  starting_screen: Rating → 👥 My Team Rating, current FY
+  demo_data:
+    - Demo rating Effective (3) for Alex Demo; edit to Highly Effective (4)
+  steps:
+    - Open Rating → My Team Rating and check the FY
+    - Read Direct reports, Completed, Pending and Submission progress
+    - Filter with Not Rated, Saved or Submitted, or search
+    - Select + Add rating, choose a level, select Submit rating (saves)
+    - Use ✎ Edit rating to change a saved rating
+    - Optionally rate from Team Structure
+  outcome: Every direct report has a Saved rating that remains editable until it is finalised.
+  mistakes:
+    - Trying to add a rating for a past or future year. New ratings are only allowed for the current year.
+    - Assuming the employee can see a saved rating. Employees see their rating only once it is finalised.
+    - Rating without referring to the end-year review.
+  closing: Saved ratings stay editable until they are finalised. Follow HR's instructions for the submission deadline.
+  recap_vo: >-
+    Let's recap. In My Team Rating, choose the current year, select Add rating, pick the level that best reflects performance, and save it. Saved ratings stay editable, and employees see their rating only once it's finalised.
+  intro_vo: >-
+    The final step of the cycle is the overall performance rating. In this video you'll rate your team using the
+    five-point scale and track your progress.
+  scenes:
+    - dur: 25
+      screen: Rating → 👥 My Team Rating
+      action: Open My Team Rating.
+      nav: Left menu → Rating → tab My Team Rating
+      mouse: Click Rating, then the My Team Rating tab. Hover over the FY dropdown.
+      highlight: Tab My Team Rating; FY dropdown
+      vo: >-
+        Go to Rating and select My Team Rating. Make sure the year at the top is the current year. New ratings
+        can only be added for the current year.
+      text: Rating → My Team Rating
+      transition: Cut
+    - dur: 30
+      screen: Manager banner
+      action: Explain the stats and progress.
+      nav: Banner
+      mouse: Hover over Direct reports, Completed, Pending, then Submission progress.
+      highlight: Stats tiles and progress bar
+      vo: >-
+        The banner summarises your team: how many direct reports you have, how many you've rated, and how many
+        are still pending. The progress bar shows how far through your ratings you are.
+      text: Direct reports · Completed · Pending
+      transition: Cut
+    - dur: 25
+      screen: Toolbar
+      action: Use the status chips and search.
+      nav: Toolbar
+      mouse: Click Not Rated, then Saved, then All. Type a name in search and press Tab.
+      highlight: Chips and search box
+      vo: >-
+        Use the chips to show only people who are Not Rated, Saved or Submitted, or search by name, job title or
+        department.
+      text: Filter · search
+      transition: Cut
+      rec:
+        enter: Alex
+        callout: Search applies when you leave the box
+    - dur: 25
+      screen: Employee card
+      action: Explain a card.
+      nav: Alex Demo's card
+      mouse: Hover over the status pill, Current rating and the + Add rating button.
+      highlight: Card parts
+      vo: >-
+        Each card shows the person's rating status, their current rating, and an action button. Not Rated means
+        no rating has been entered yet.
+      text: ● Not Rated
+      transition: Cut
+    - dur: 50
+      screen: Rate panel
+      action: Add a rating.
+      nav: Card → + Add rating
+      mouse: Click + Add rating. Hover over each option. Click Effective. Click Submit rating.
+      highlight: Five options with descriptions; selected ✓
+      vo: >-
+        Select Add rating. The evaluation panel shows the employee and the year. Read each level carefully: from
+        Unsatisfactory, through Needs Improvement, Effective and Highly Effective, up to Exceptional. Choose the
+        rating that best reflects the employee's performance, based on their end-year review, and select Submit
+        rating to save it.
+      text: Choose the level that best reflects performance
+      transition: Cut
+      rec:
+        result: "Message: Rating saved successfully! The card shows ● Saved and Effective."
+        pause: 2 seconds
+        zoom: 125% on the option list
+    - dur: 30
+      screen: Employee card → rate panel
+      action: Edit a saved rating.
+      nav: Card → ✎ Edit rating
+      mouse: Click Edit rating. Select Highly Effective. Click Submit rating.
+      highlight: Status Saved; title Edit employee rating; footer note
+      vo: >-
+        Saved ratings remain editable. Select Edit rating, choose a different level, and save again. As the note
+        says, you can keep editing until the deadline.
+      text: Saved = still editable
+      transition: Cut
+      rec:
+        result: The card shows Highly Effective.
+    - dur: 35
+      screen: Status chips → Submitted
+      action: Explain Submitted and employee visibility.
+      nav: Chip Submitted
+      mouse: Click Submitted. Hover over a Submitted card (if available in the demo data).
+      highlight: ✓ Submitted (disabled)
+      vo: >-
+        Once a rating has been finalised, its status changes to Submitted and it can no longer be edited. Only
+        then does it appear on the employee's own My Rating page. A saved rating is never visible to the
+        employee.
+      text: Submitted = locked · visible to the employee
+      transition: Cut
+      rec:
+        callout: Do not show or describe a bulk "Submit all" button (QA flag F-01)
+    - dur: 40
+      screen: Rating → 🏢 Team Structure
+      action: Rate from the org chart.
+      nav: Tab Team Structure
+      mouse: Click Team Structure. Hover over SELECTED MANAGER and a direct report card's + Add rating.
+      highlight: Direct report cards; + Add rating
+      vo: >-
+        You can also rate from Team Structure, which shows your position in the organisation and your direct
+        reports. The Add rating button appears only on your own direct reports' cards, and it opens the same
+        evaluation panel.
+      text: Team Structure → + Add rating
+      transition: Fade to closing

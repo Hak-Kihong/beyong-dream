@@ -1,0 +1,309 @@
+1
+00:00:00,300 --> 00:00:05,698
+Setting clear KPIs is the foundation of
+your performance year.
+
+2
+00:00:05,748 --> 00:00:12,641
+In this video you'll build your KPIs,
+check their weights add up to one hundred
+
+3
+00:00:12,691 --> 00:00:17,650
+percent, and send them to your line
+manager for approval.
+
+4
+00:00:18,300 --> 00:00:26,062
+Start in KPI Setting, on the My KPIs tab,
+with the current year selected.
+
+5
+00:00:26,112 --> 00:00:31,734
+The weight panel shows the total weight of
+your KPIs.
+
+6
+00:00:31,784 --> 00:00:39,868
+Right now it's zero, and the message
+reminds you that your total weight must
+
+7
+00:00:39,918 --> 00:00:42,650
+reach one hundred percent.
+
+8
+00:00:43,300 --> 00:00:47,698
+To create a KPI, select Add New KPI.
+
+9
+00:00:47,748 --> 00:00:49,305
+A form opens.
+
+10
+00:00:49,355 --> 00:00:59,561
+It's titled Add new KPIs, because you can
+add several KPIs one after another before
+
+11
+00:00:59,611 --> 00:01:02,650
+you submit them together.
+
+12
+00:01:03,300 --> 00:01:06,534
+Start with the KPI title.
+
+13
+00:01:06,584 --> 00:01:17,437
+Make it clear and measurable, for example
+"Reduce average customer-claim turnaround
+
+14
+00:01:17,487 --> 00:01:20,327
+to five working days".
+
+15
+00:01:20,377 --> 00:01:30,310
+Then use KPI detail to describe the
+expected outcome and how success will be
+
+16
+00:01:30,360 --> 00:01:37,272
+measured: the data source, the target and
+the timing.
+
+17
+00:01:37,322 --> 00:01:46,468
+Your manager will use this to decide
+whether to approve the KPI, so be
+
+18
+00:01:46,518 --> 00:01:47,650
+specific.
+
+19
+00:01:48,300 --> 00:02:06,582
+The KPI year is filled in for you with the
+current year, and it can't be changed.
+
+20
+00:02:06,632 --> 00:02:22,650
+Next, choose a due date, the date by which
+this KPI should be achieved.
+
+21
+00:02:23,300 --> 00:02:27,392
+Now complete the four dropdowns.
+
+22
+00:02:27,442 --> 00:02:33,606
+Category lets you choose one or more
+categories.
+
+23
+00:02:33,656 --> 00:02:39,431
+Related to links the KPI to what it
+supports.
+
+24
+00:02:39,481 --> 00:02:46,421
+Weight is how much this KPI counts towards
+your total.
+
+25
+00:02:46,471 --> 00:02:49,786
+This one is forty percent.
+
+26
+00:02:49,836 --> 00:02:55,1000
+KPI status describes where the KPI stands
+today.
+
+27
+00:02:56,050 --> 00:03:05,320
+If a KPI later becomes no longer
+applicable, that status removes it from
+
+28
+00:03:05,370 --> 00:03:07,650
+your total weight.
+
+29
+00:03:08,300 --> 00:03:10,875
+Select Add to draft.
+
+30
+00:03:10,925 --> 00:03:20,981
+You'll see a confirmation, the form
+clears, and your KPI appears in the draft
+
+31
+00:03:21,031 --> 00:03:22,425
+list below.
+
+32
+00:03:22,475 --> 00:03:33,319
+The heading shows how many drafts you have
+and what your total weight will be after
+
+33
+00:03:33,369 --> 00:03:37,650
+you submit, forty percent so far.
+
+34
+00:03:38,300 --> 00:03:46,202
+Repeat the same steps for each of your
+KPIs.
+
+35
+00:03:46,252 --> 00:03:55,239
+Here we've added two more, at thirty
+percent each.
+
+36
+00:03:55,289 --> 00:04:09,517
+The draft heading now shows three KPIs and
+a weight after submit of exactly one
+
+37
+00:04:09,567 --> 00:04:12,409
+hundred percent.
+
+38
+00:04:12,459 --> 00:04:17,650
+That's what we're aiming for.
+
+39
+00:04:18,300 --> 00:04:24,626
+Need to change something before you
+submit?
+
+40
+00:04:24,676 --> 00:04:28,036
+Select Edit on a draft.
+
+41
+00:04:28,086 --> 00:04:40,047
+Its details load back into the form, and
+the main button changes to Update draft.
+
+42
+00:04:40,097 --> 00:04:44,643
+Make your change and select it.
+
+43
+00:04:44,693 --> 00:04:52,650
+You can also select Remove to delete a
+draft entirely.
+
+44
+00:04:53,300 --> 00:04:55,624
+One important tip.
+
+45
+00:04:55,674 --> 00:05:00,900
+Drafts only exist until you submit them.
+
+46
+00:05:00,950 --> 00:05:10,924
+If you close or refresh the app before
+submitting, your drafts will be lost.
+
+47
+00:05:10,974 --> 00:05:17,650
+So finish your list and submit in the same
+session.
+
+48
+00:05:18,300 --> 00:05:23,073
+When your list is complete, select Submit
+to manager.
+
+49
+00:05:23,123 --> 00:05:29,897
+If your total would be more than one
+hundred percent, the app stops you and
+
+50
+00:05:29,947 --> 00:05:34,811
+tells you the total, so reduce a weight
+and try again.
+
+51
+00:05:34,861 --> 00:05:42,272
+If it's under one hundred percent, your
+KPIs are still submitted, but you'll see a
+
+52
+00:05:42,322 --> 00:05:46,549
+reminder that the total must reach one
+hundred.
+
+53
+00:05:46,599 --> 00:05:54,010
+Here we're at exactly one hundred, so the
+KPIs are submitted and your line manager
+
+54
+00:05:54,060 --> 00:05:57,650
+receives an email asking them to review.
+
+55
+00:05:58,300 --> 00:06:08,482
+Back on My KPIs, your three KPIs are
+listed with an approval status of Pending,
+
+56
+00:06:08,532 --> 00:06:15,346
+and the weight panel confirms your total
+is complete.
+
+57
+00:06:15,396 --> 00:06:25,966
+Pending KPIs can still be edited, but each
+edit sends the KPI back to your manager
+
+58
+00:06:26,016 --> 00:06:27,650
+for approval.
+
+59
+00:06:28,300 --> 00:06:29,296
+Let's recap.
+
+60
+00:06:29,346 --> 00:06:35,831
+Select Add New KPI, complete every
+required field, and add each KPI to your
+
+61
+00:06:35,881 --> 00:06:36,790
+draft list.
+
+62
+00:06:36,840 --> 00:06:43,587
+Check that the weight after submit is
+exactly one hundred percent, then select
+
+63
+00:06:43,637 --> 00:06:47,334
+Submit to manager before you close the
+app.
+
+64
+00:06:47,384 --> 00:06:52,650
+Your KPIs then stay Pending until your
+manager approves them.
+
+65
+00:06:53,300 --> 00:06:57,019
+Your KPIs are now with your line manager.
+
+66
+00:06:57,069 --> 00:07:02,811
+Watch Tracking and Updating Your KPIs to
+follow their approval.
+
+67
+00:07:02,861 --> 00:07:04,650
+Thanks for watching.
